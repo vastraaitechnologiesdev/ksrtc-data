@@ -1,8 +1,8 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "lastUpdated": "2026-12-08",
   "totalCities": 459,
-  "totalBuses": 1319,
+  "totalBuses": 1320,
   "cities": [
     {
       "CityID": "10684",
@@ -36926,7 +36926,7 @@
       "arrangement": "3X2",
       "hasAC": false,
       "days": "SMTWTFS",
-      "status": "ACTIVE",
+      "status": "CANCELLED",
       "segments": [
         {
           "fromId": "434",
@@ -41885,7 +41885,7 @@
           "to": "Kozhikode University",
           "departure": "15:30",
           "arrival": "19:10",
-          "fare": 249
+          "fare": 248
         },
         {
           "fromId": "466",
@@ -42191,7 +42191,7 @@
           "to": "Thrissur (8)",
           "departure": "12:40",
           "arrival": "16:25",
-          "fare": 244
+          "fare": 245
         },
         {
           "fromId": "10080",
@@ -42218,7 +42218,7 @@
           "to": "Kozhikode (11)",
           "departure": "13:55",
           "arrival": "19:45",
-          "fare": 363
+          "fare": 362
         },
         {
           "fromId": "440",
@@ -42461,7 +42461,7 @@
           "to": "Perumbavoor (69)",
           "departure": "09:00",
           "arrival": "14:25",
-          "fare": 389
+          "fare": 388
         },
         {
           "fromId": "443",
@@ -42493,258 +42493,6 @@
       "days": "SMTWTFS",
       "status": "ACTIVE",
       "segments": [
-        {
-          "fromId": "434",
-          "from": "Adoor (42)",
-          "toId": "466",
-          "to": "Chalakudy (75)",
-          "departure": "01:20",
-          "arrival": "05:10",
-          "fare": 204
-        },
-        {
-          "fromId": "434",
-          "from": "Adoor (42)",
-          "toId": "1323",
-          "to": "Changanassery (52)",
-          "departure": "01:20",
-          "arrival": "02:20",
-          "fare": 62
-        },
-        {
-          "fromId": "434",
-          "from": "Adoor (42)",
-          "toId": "439",
-          "to": "Kottayam (5)",
-          "departure": "01:20",
-          "arrival": "02:45",
-          "fare": 81
-        },
-        {
-          "fromId": "434",
-          "from": "Adoor (42)",
-          "toId": "440",
-          "to": "Muvattupuzha (67)",
-          "departure": "01:20",
-          "arrival": "04:05",
-          "fare": 150
-        },
-        {
-          "fromId": "434",
-          "from": "Adoor (42)",
-          "toId": "441",
-          "to": "Perumbavoor (69)",
-          "departure": "01:20",
-          "arrival": "04:30",
-          "fare": 171
-        },
-        {
-          "fromId": "434",
-          "from": "Adoor (42)",
-          "toId": "506",
-          "to": "Thrissur (8)",
-          "departure": "01:20",
-          "arrival": "05:50",
-          "fare": 236
-        },
-        {
-          "fromId": "1323",
-          "from": "Changanassery (52)",
-          "toId": "466",
-          "to": "Chalakudy (75)",
-          "departure": "02:20",
-          "arrival": "05:10",
-          "fare": 158
-        },
-        {
-          "fromId": "1323",
-          "from": "Changanassery (52)",
-          "toId": "440",
-          "to": "Muvattupuzha (67)",
-          "departure": "02:20",
-          "arrival": "04:05",
-          "fare": 98
-        },
-        {
-          "fromId": "1323",
-          "from": "Changanassery (52)",
-          "toId": "441",
-          "to": "Perumbavoor (69)",
-          "departure": "02:20",
-          "arrival": "04:30",
-          "fare": 125
-        },
-        {
-          "fromId": "1323",
-          "from": "Changanassery (52)",
-          "toId": "506",
-          "to": "Thrissur (8)",
-          "departure": "02:20",
-          "arrival": "05:50",
-          "fare": 190
-        },
-        {
-          "fromId": "436",
-          "from": "Chengannur (50)",
-          "toId": "466",
-          "to": "Chalakudy (75)",
-          "departure": "01:55",
-          "arrival": "05:10",
-          "fare": 177
-        },
-        {
-          "fromId": "436",
-          "from": "Chengannur (50)",
-          "toId": "440",
-          "to": "Muvattupuzha (67)",
-          "departure": "01:55",
-          "arrival": "04:05",
-          "fare": 123
-        },
-        {
-          "fromId": "436",
-          "from": "Chengannur (50)",
-          "toId": "441",
-          "to": "Perumbavoor (69)",
-          "departure": "01:55",
-          "arrival": "04:30",
-          "fare": 144
-        },
-        {
-          "fromId": "436",
-          "from": "Chengannur (50)",
-          "toId": "506",
-          "to": "Thrissur (8)",
-          "departure": "01:55",
-          "arrival": "05:50",
-          "fare": 209
-        },
-        {
-          "fromId": "433",
-          "from": "Kottarakkara",
-          "toId": "466",
-          "to": "Chalakudy (75)",
-          "departure": "00:55",
-          "arrival": "05:10",
-          "fare": 225
-        },
-        {
-          "fromId": "433",
-          "from": "Kottarakkara",
-          "toId": "1323",
-          "to": "Changanassery (52)",
-          "departure": "00:55",
-          "arrival": "02:20",
-          "fare": 84
-        },
-        {
-          "fromId": "433",
-          "from": "Kottarakkara",
-          "toId": "436",
-          "to": "Chengannur (50)",
-          "departure": "00:55",
-          "arrival": "01:55",
-          "fare": 64
-        },
-        {
-          "fromId": "433",
-          "from": "Kottarakkara",
-          "toId": "439",
-          "to": "Kottayam (5)",
-          "departure": "00:55",
-          "arrival": "02:45",
-          "fare": 103
-        },
-        {
-          "fromId": "433",
-          "from": "Kottarakkara",
-          "toId": "440",
-          "to": "Muvattupuzha (67)",
-          "departure": "00:55",
-          "arrival": "04:05",
-          "fare": 171
-        },
-        {
-          "fromId": "433",
-          "from": "Kottarakkara",
-          "toId": "441",
-          "to": "Perumbavoor (69)",
-          "departure": "00:55",
-          "arrival": "04:30",
-          "fare": 193
-        },
-        {
-          "fromId": "433",
-          "from": "Kottarakkara",
-          "toId": "437",
-          "to": "Thiruvalla (51)",
-          "departure": "00:55",
-          "arrival": "02:10",
-          "fare": 75
-        },
-        {
-          "fromId": "433",
-          "from": "Kottarakkara",
-          "toId": "506",
-          "to": "Thrissur (8)",
-          "departure": "00:55",
-          "arrival": "05:50",
-          "fare": 258
-        },
-        {
-          "fromId": "439",
-          "from": "Kottayam (5)",
-          "toId": "466",
-          "to": "Chalakudy (75)",
-          "departure": "02:45",
-          "arrival": "05:10",
-          "fare": 139
-        },
-        {
-          "fromId": "439",
-          "from": "Kottayam (5)",
-          "toId": "440",
-          "to": "Muvattupuzha (67)",
-          "departure": "02:45",
-          "arrival": "04:05",
-          "fare": 78
-        },
-        {
-          "fromId": "439",
-          "from": "Kottayam (5)",
-          "toId": "441",
-          "to": "Perumbavoor (69)",
-          "departure": "02:45",
-          "arrival": "04:30",
-          "fare": 100
-        },
-        {
-          "fromId": "439",
-          "from": "Kottayam (5)",
-          "toId": "506",
-          "to": "Thrissur (8)",
-          "departure": "02:45",
-          "arrival": "05:50",
-          "fare": 171
-        },
-        {
-          "fromId": "440",
-          "from": "Muvattupuzha (67)",
-          "toId": "466",
-          "to": "Chalakudy (75)",
-          "departure": "04:05",
-          "arrival": "05:10",
-          "fare": 70
-        },
-        {
-          "fromId": "440",
-          "from": "Muvattupuzha (67)",
-          "toId": "506",
-          "to": "Thrissur (8)",
-          "departure": "04:05",
-          "arrival": "05:50",
-          "fare": 103
-        },
         {
           "fromId": "1211",
           "from": "Neyyattinkara (18)",
@@ -42843,51 +42591,6 @@
           "departure": "22:30",
           "arrival": "23:15",
           "fare": 36
-        },
-        {
-          "fromId": "441",
-          "from": "Perumbavoor (69)",
-          "toId": "506",
-          "to": "Thrissur (8)",
-          "departure": "04:30",
-          "arrival": "05:50",
-          "fare": 81
-        },
-        {
-          "fromId": "437",
-          "from": "Thiruvalla (51)",
-          "toId": "466",
-          "to": "Chalakudy (75)",
-          "departure": "02:10",
-          "arrival": "05:10",
-          "fare": 166
-        },
-        {
-          "fromId": "437",
-          "from": "Thiruvalla (51)",
-          "toId": "440",
-          "to": "Muvattupuzha (67)",
-          "departure": "02:10",
-          "arrival": "04:05",
-          "fare": 112
-        },
-        {
-          "fromId": "437",
-          "from": "Thiruvalla (51)",
-          "toId": "441",
-          "to": "Perumbavoor (69)",
-          "departure": "02:10",
-          "arrival": "04:30",
-          "fare": 133
-        },
-        {
-          "fromId": "437",
-          "from": "Thiruvalla (51)",
-          "toId": "506",
-          "to": "Thrissur (8)",
-          "departure": "02:10",
-          "arrival": "05:50",
-          "fare": 198
         },
         {
           "fromId": "443",
@@ -47624,7 +47327,7 @@
           "to": "Kalpetta (89)",
           "departure": "02:20",
           "arrival": "03:55",
-          "fare": 124
+          "fare": 161
         },
         {
           "fromId": "440",
@@ -58826,7 +58529,7 @@
           "to": "Changanassery (52)",
           "departure": "06:50",
           "arrival": "08:25",
-          "fare": 127
+          "fare": 126
         },
         {
           "fromId": "433",
@@ -58952,7 +58655,7 @@
           "to": "Kottayam (5)",
           "departure": "05:10",
           "arrival": "08:55",
-          "fare": 269
+          "fare": 268
         },
         {
           "fromId": "443",
@@ -61805,7 +61508,7 @@
           "to": "Kottarakkara",
           "departure": "07:25",
           "arrival": "09:30",
-          "fare": 143
+          "fare": 142
         },
         {
           "fromId": "443",
@@ -61823,7 +61526,7 @@
           "to": "Thiruvalla (51)",
           "departure": "07:25",
           "arrival": "10:30",
-          "fare": 229
+          "fare": 228
         }
       ]
     },
@@ -62609,7 +62312,7 @@
           "to": "Ernakulam (7)",
           "departure": "08:45",
           "arrival": "12:15",
-          "fare": 221
+          "fare": 220
         },
         {
           "fromId": "434",
@@ -88655,7 +88358,7 @@
           "to": "Kottarakkara",
           "departure": "00:45",
           "arrival": "02:10",
-          "fare": 127
+          "fare": 126
         },
         {
           "fromId": "1323",
@@ -90416,7 +90119,7 @@
           "to": "Adoor (42)",
           "departure": "03:46",
           "arrival": "07:16",
-          "fare": 347
+          "fare": 371
         },
         {
           "fromId": "466",
@@ -90434,7 +90137,7 @@
           "to": "Chengannur (50)",
           "departure": "03:46",
           "arrival": "06:51",
-          "fare": 277
+          "fare": 296
         },
         {
           "fromId": "466",
@@ -90443,7 +90146,7 @@
           "to": "Kottarakkara",
           "departure": "03:46",
           "arrival": "07:46",
-          "fare": 347
+          "fare": 371
         },
         {
           "fromId": "466",
@@ -90488,7 +90191,7 @@
           "to": "Trivandrum (1)",
           "departure": "03:46",
           "arrival": "09:51",
-          "fare": 459
+          "fare": 491
         },
         {
           "fromId": "1323",
@@ -90695,7 +90398,7 @@
           "to": "Adoor (42)",
           "departure": "01:51",
           "arrival": "07:16",
-          "fare": 508
+          "fare": 544
         },
         {
           "fromId": "462",
@@ -90722,7 +90425,7 @@
           "to": "Chengannur (50)",
           "departure": "01:51",
           "arrival": "06:51",
-          "fare": 438
+          "fare": 469
         },
         {
           "fromId": "462",
@@ -90731,7 +90434,7 @@
           "to": "Kottarakkara",
           "departure": "01:51",
           "arrival": "07:46",
-          "fare": 508
+          "fare": 544
         },
         {
           "fromId": "462",
@@ -90785,7 +90488,7 @@
           "to": "Trivandrum (1)",
           "departure": "01:51",
           "arrival": "09:51",
-          "fare": 620
+          "fare": 664
         },
         {
           "fromId": "441",
@@ -90902,7 +90605,7 @@
           "to": "Adoor (42)",
           "departure": "03:16",
           "arrival": "07:16",
-          "fare": 396
+          "fare": 424
         },
         {
           "fromId": "506",
@@ -90929,7 +90632,7 @@
           "to": "Chengannur (50)",
           "departure": "03:16",
           "arrival": "06:51",
-          "fare": 326
+          "fare": 349
         },
         {
           "fromId": "506",
@@ -90938,7 +90641,7 @@
           "to": "Kottarakkara",
           "departure": "03:16",
           "arrival": "07:46",
-          "fare": 396
+          "fare": 424
         },
         {
           "fromId": "506",
@@ -90983,7 +90686,7 @@
           "to": "Trivandrum (1)",
           "departure": "03:16",
           "arrival": "09:51",
-          "fare": 508
+          "fare": 544
         }
       ]
     },
@@ -97874,7 +97577,7 @@
           "to": "Trivandrum (1)",
           "departure": "16:10",
           "arrival": "18:20",
-          "fare": 161
+          "fare": 160
         },
         {
           "fromId": "1323",
@@ -97901,7 +97604,7 @@
           "to": "Kottarakkara",
           "departure": "15:10",
           "arrival": "16:40",
-          "fare": 121
+          "fare": 120
         },
         {
           "fromId": "1323",
@@ -99758,7 +99461,7 @@
       "arrangement": "3X2",
       "hasAC": false,
       "days": "SMTWTFS",
-      "status": "ACTIVE",
+      "status": "CANCELLED",
       "segments": [
         {
           "fromId": "434",
@@ -103352,7 +103055,7 @@
           "to": "Kottarakkara",
           "departure": "09:50",
           "arrival": "11:40",
-          "fare": 141
+          "fare": 140
         },
         {
           "fromId": "439",
@@ -108473,87 +108176,6 @@
           "fare": 135
         },
         {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "434",
-          "to": "Adoor (42)",
-          "departure": "22:35",
-          "arrival": "02:55",
-          "fare": 224
-        },
-        {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "1323",
-          "to": "Changanassery (52)",
-          "departure": "22:35",
-          "arrival": "01:40",
-          "fare": 173
-        },
-        {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "436",
-          "to": "Chengannur (50)",
-          "departure": "22:35",
-          "arrival": "02:15",
-          "fare": 194
-        },
-        {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "433",
-          "to": "Kottarakkara",
-          "departure": "22:35",
-          "arrival": "03:35",
-          "fare": 246
-        },
-        {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "439",
-          "to": "Kottayam (5)",
-          "departure": "22:35",
-          "arrival": "01:10",
-          "fare": 152
-        },
-        {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "440",
-          "to": "Muvattupuzha (67)",
-          "departure": "22:35",
-          "arrival": "23:50",
-          "fare": 77
-        },
-        {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "441",
-          "to": "Perumbavoor (69)",
-          "departure": "22:35",
-          "arrival": "23:20",
-          "fare": 52
-        },
-        {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "437",
-          "to": "Thiruvalla (51)",
-          "departure": "22:35",
-          "arrival": "01:55",
-          "fare": 182
-        },
-        {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "443",
-          "to": "Trivandrum (1)",
-          "departure": "22:35",
-          "arrival": "05:30",
-          "fare": 333
-        },
-        {
           "fromId": "1323",
           "from": "Changanassery (52)",
           "toId": "434",
@@ -108689,348 +108311,6 @@
           "fare": 204
         },
         {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "434",
-          "to": "Adoor (42)",
-          "departure": "18:30",
-          "arrival": "02:55",
-          "fare": 416
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "466",
-          "to": "Chalakudy (75)",
-          "departure": "18:30",
-          "arrival": "22:35",
-          "fare": 217
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "1323",
-          "to": "Changanassery (52)",
-          "departure": "18:30",
-          "arrival": "01:40",
-          "fare": 366
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "436",
-          "to": "Chengannur (50)",
-          "departure": "18:30",
-          "arrival": "02:15",
-          "fare": 387
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "433",
-          "to": "Kottarakkara",
-          "departure": "18:30",
-          "arrival": "03:35",
-          "fare": 440
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "439",
-          "to": "Kottayam (5)",
-          "departure": "18:30",
-          "arrival": "01:10",
-          "fare": 344
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "10080",
-          "to": "Kozhikode University",
-          "departure": "18:30",
-          "arrival": "19:05",
-          "fare": 42
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "440",
-          "to": "Muvattupuzha (67)",
-          "departure": "18:30",
-          "arrival": "23:50",
-          "fare": 277
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "441",
-          "to": "Perumbavoor (69)",
-          "departure": "18:30",
-          "arrival": "23:20",
-          "fare": 253
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "437",
-          "to": "Thiruvalla (51)",
-          "departure": "18:30",
-          "arrival": "01:55",
-          "fare": 374
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "506",
-          "to": "Thrissur (8)",
-          "departure": "18:30",
-          "arrival": "21:50",
-          "fare": 181
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "443",
-          "to": "Trivandrum (1)",
-          "departure": "18:30",
-          "arrival": "05:30",
-          "fare": 525
-        },
-        {
-          "fromId": "10080",
-          "from": "Kozhikode University",
-          "toId": "434",
-          "to": "Adoor (42)",
-          "departure": "19:05",
-          "arrival": "02:55",
-          "fare": 390
-        },
-        {
-          "fromId": "10080",
-          "from": "Kozhikode University",
-          "toId": "466",
-          "to": "Chalakudy (75)",
-          "departure": "19:05",
-          "arrival": "22:35",
-          "fare": 191
-        },
-        {
-          "fromId": "10080",
-          "from": "Kozhikode University",
-          "toId": "1323",
-          "to": "Changanassery (52)",
-          "departure": "19:05",
-          "arrival": "01:40",
-          "fare": 339
-        },
-        {
-          "fromId": "10080",
-          "from": "Kozhikode University",
-          "toId": "436",
-          "to": "Chengannur (50)",
-          "departure": "19:05",
-          "arrival": "02:15",
-          "fare": 360
-        },
-        {
-          "fromId": "10080",
-          "from": "Kozhikode University",
-          "toId": "433",
-          "to": "Kottarakkara",
-          "departure": "19:05",
-          "arrival": "03:35",
-          "fare": 413
-        },
-        {
-          "fromId": "10080",
-          "from": "Kozhikode University",
-          "toId": "439",
-          "to": "Kottayam (5)",
-          "departure": "19:05",
-          "arrival": "01:10",
-          "fare": 318
-        },
-        {
-          "fromId": "10080",
-          "from": "Kozhikode University",
-          "toId": "440",
-          "to": "Muvattupuzha (67)",
-          "departure": "19:05",
-          "arrival": "23:50",
-          "fare": 250
-        },
-        {
-          "fromId": "10080",
-          "from": "Kozhikode University",
-          "toId": "441",
-          "to": "Perumbavoor (69)",
-          "departure": "19:05",
-          "arrival": "23:20",
-          "fare": 226
-        },
-        {
-          "fromId": "10080",
-          "from": "Kozhikode University",
-          "toId": "437",
-          "to": "Thiruvalla (51)",
-          "departure": "19:05",
-          "arrival": "01:55",
-          "fare": 348
-        },
-        {
-          "fromId": "10080",
-          "from": "Kozhikode University",
-          "toId": "506",
-          "to": "Thrissur (8)",
-          "departure": "19:05",
-          "arrival": "21:50",
-          "fare": 154
-        },
-        {
-          "fromId": "10080",
-          "from": "Kozhikode University",
-          "toId": "443",
-          "to": "Trivandrum (1)",
-          "departure": "19:05",
-          "arrival": "05:30",
-          "fare": 500
-        },
-        {
-          "fromId": "440",
-          "from": "Muvattupuzha (67)",
-          "toId": "434",
-          "to": "Adoor (42)",
-          "departure": "23:50",
-          "arrival": "02:55",
-          "fare": 164
-        },
-        {
-          "fromId": "440",
-          "from": "Muvattupuzha (67)",
-          "toId": "1323",
-          "to": "Changanassery (52)",
-          "departure": "23:50",
-          "arrival": "01:40",
-          "fare": 114
-        },
-        {
-          "fromId": "440",
-          "from": "Muvattupuzha (67)",
-          "toId": "436",
-          "to": "Chengannur (50)",
-          "departure": "23:50",
-          "arrival": "02:15",
-          "fare": 135
-        },
-        {
-          "fromId": "440",
-          "from": "Muvattupuzha (67)",
-          "toId": "433",
-          "to": "Kottarakkara",
-          "departure": "23:50",
-          "arrival": "03:35",
-          "fare": 187
-        },
-        {
-          "fromId": "440",
-          "from": "Muvattupuzha (67)",
-          "toId": "439",
-          "to": "Kottayam (5)",
-          "departure": "23:50",
-          "arrival": "01:10",
-          "fare": 87
-        },
-        {
-          "fromId": "440",
-          "from": "Muvattupuzha (67)",
-          "toId": "437",
-          "to": "Thiruvalla (51)",
-          "departure": "23:50",
-          "arrival": "01:55",
-          "fare": 123
-        },
-        {
-          "fromId": "440",
-          "from": "Muvattupuzha (67)",
-          "toId": "443",
-          "to": "Trivandrum (1)",
-          "departure": "23:50",
-          "arrival": "05:30",
-          "fare": 273
-        },
-        {
-          "fromId": "441",
-          "from": "Perumbavoor (69)",
-          "toId": "434",
-          "to": "Adoor (42)",
-          "departure": "23:20",
-          "arrival": "02:55",
-          "fare": 187
-        },
-        {
-          "fromId": "441",
-          "from": "Perumbavoor (69)",
-          "toId": "1323",
-          "to": "Changanassery (52)",
-          "departure": "23:20",
-          "arrival": "01:40",
-          "fare": 137
-        },
-        {
-          "fromId": "441",
-          "from": "Perumbavoor (69)",
-          "toId": "436",
-          "to": "Chengannur (50)",
-          "departure": "23:20",
-          "arrival": "02:15",
-          "fare": 158
-        },
-        {
-          "fromId": "441",
-          "from": "Perumbavoor (69)",
-          "toId": "433",
-          "to": "Kottarakkara",
-          "departure": "23:20",
-          "arrival": "03:35",
-          "fare": 212
-        },
-        {
-          "fromId": "441",
-          "from": "Perumbavoor (69)",
-          "toId": "439",
-          "to": "Kottayam (5)",
-          "departure": "23:20",
-          "arrival": "01:10",
-          "fare": 116
-        },
-        {
-          "fromId": "441",
-          "from": "Perumbavoor (69)",
-          "toId": "440",
-          "to": "Muvattupuzha (67)",
-          "departure": "23:20",
-          "arrival": "23:50",
-          "fare": 40
-        },
-        {
-          "fromId": "441",
-          "from": "Perumbavoor (69)",
-          "toId": "437",
-          "to": "Thiruvalla (51)",
-          "departure": "23:20",
-          "arrival": "01:55",
-          "fare": 146
-        },
-        {
-          "fromId": "441",
-          "from": "Perumbavoor (69)",
-          "toId": "443",
-          "to": "Trivandrum (1)",
-          "departure": "23:20",
-          "arrival": "05:30",
-          "fare": 297
-        },
-        {
           "fromId": "437",
           "from": "Thiruvalla (51)",
           "toId": "434",
@@ -109065,69 +108345,6 @@
           "departure": "01:55",
           "arrival": "05:30",
           "fare": 175
-        },
-        {
-          "fromId": "506",
-          "from": "Thrissur (8)",
-          "toId": "434",
-          "to": "Adoor (42)",
-          "departure": "21:50",
-          "arrival": "02:55",
-          "fare": 259
-        },
-        {
-          "fromId": "506",
-          "from": "Thrissur (8)",
-          "toId": "466",
-          "to": "Chalakudy (75)",
-          "departure": "21:50",
-          "arrival": "22:35",
-          "fare": 52
-        },
-        {
-          "fromId": "506",
-          "from": "Thrissur (8)",
-          "toId": "1323",
-          "to": "Changanassery (52)",
-          "departure": "21:50",
-          "arrival": "01:40",
-          "fare": 208
-        },
-        {
-          "fromId": "506",
-          "from": "Thrissur (8)",
-          "toId": "436",
-          "to": "Chengannur (50)",
-          "departure": "21:50",
-          "arrival": "02:15",
-          "fare": 229
-        },
-        {
-          "fromId": "506",
-          "from": "Thrissur (8)",
-          "toId": "433",
-          "to": "Kottarakkara",
-          "departure": "21:50",
-          "arrival": "03:35",
-          "fare": 283
-        },
-        {
-          "fromId": "506",
-          "from": "Thrissur (8)",
-          "toId": "439",
-          "to": "Kottayam (5)",
-          "departure": "21:50",
-          "arrival": "01:10",
-          "fare": 187
-        },
-        {
-          "fromId": "506",
-          "from": "Thrissur (8)",
-          "toId": "440",
-          "to": "Muvattupuzha (67)",
-          "departure": "21:50",
-          "arrival": "23:50",
-          "fare": 119
         }
       ]
     },
@@ -112949,7 +112166,7 @@
       "arrangement": "3X2",
       "hasAC": false,
       "days": "SMTWTFS",
-      "status": "ACTIVE",
+      "status": "CANCELLED",
       "segments": [
         {
           "fromId": "434",
@@ -130607,7 +129824,7 @@
           "to": "Kozhikode (11)",
           "departure": "00:15",
           "arrival": "06:25",
-          "fare": 425
+          "fare": 424
         },
         {
           "fromId": "470",
@@ -132941,7 +132158,7 @@
           "to": "Kozhikode University",
           "departure": "18:25",
           "arrival": "00:00",
-          "fare": 389
+          "fare": 388
         },
         {
           "fromId": "470",
@@ -133040,7 +132257,7 @@
           "to": "Ernakulam (7)",
           "departure": "16:40",
           "arrival": "19:14",
-          "fare": 201
+          "fare": 200
         },
         {
           "fromId": "446",
@@ -133103,7 +132320,7 @@
           "to": "Cherthala (49)",
           "departure": "15:40",
           "arrival": "18:25",
-          "fare": 200
+          "fare": 201
         },
         {
           "fromId": "445",
@@ -133274,7 +132491,7 @@
           "to": "Thrissur (8)",
           "departure": "14:00",
           "arrival": "21:30",
-          "fare": 504
+          "fare": 505
         }
       ]
     },
@@ -133484,7 +132701,7 @@
           "to": "Kozhikode (11)",
           "departure": "06:05",
           "arrival": "10:10",
-          "fare": 283
+          "fare": 282
         },
         {
           "fromId": "466",
@@ -133538,7 +132755,7 @@
           "to": "Kozhikode (11)",
           "departure": "03:45",
           "arrival": "10:10",
-          "fare": 425
+          "fare": 424
         },
         {
           "fromId": "470",
@@ -133673,7 +132890,7 @@
           "to": "Thrissur (8)",
           "departure": "02:25",
           "arrival": "06:50",
-          "fare": 327
+          "fare": 326
         },
         {
           "fromId": "445",
@@ -133835,7 +133052,7 @@
           "to": "Kayamkulam (45)",
           "departure": "00:00",
           "arrival": "02:25",
-          "fare": 207
+          "fare": 206
         },
         {
           "fromId": "443",
@@ -144521,7 +143738,7 @@
       "arrangement": "3X2",
       "hasAC": true,
       "days": "SMTWTFS",
-      "status": "ACTIVE",
+      "status": "CANCELLED",
       "segments": [
         {
           "fromId": "448",
@@ -145398,15 +144615,6 @@
           "departure": "17:05",
           "arrival": "23:00",
           "fare": 249
-        },
-        {
-          "fromId": "9344",
-          "from": "Perinthalmanna (82)",
-          "toId": "2546",
-          "to": "Nilambur (84)",
-          "departure": "00:50",
-          "arrival": "01:55",
-          "fare": 62
         },
         {
           "fromId": "10283",
@@ -147290,7 +146498,7 @@
           "to": "Palakkad (9)",
           "departure": "05:40",
           "arrival": "09:40",
-          "fare": 203
+          "fare": 202
         },
         {
           "fromId": "449",
@@ -152099,7 +151307,7 @@
           "to": "Aluva (70)",
           "departure": "17:45",
           "arrival": "19:35",
-          "fare": 221
+          "fare": 235
         },
         {
           "fromId": "448",
@@ -152108,7 +151316,7 @@
           "to": "Chalakudy (75)",
           "departure": "17:45",
           "arrival": "20:10",
-          "fare": 244
+          "fare": 259
         },
         {
           "fromId": "448",
@@ -152117,7 +151325,7 @@
           "to": "Cherthala (49)",
           "departure": "17:45",
           "arrival": "18:10",
-          "fare": 161
+          "fare": 171
         },
         {
           "fromId": "448",
@@ -152126,7 +151334,7 @@
           "to": "Ernakulam (7)",
           "departure": "17:45",
           "arrival": "19:10",
-          "fare": 161
+          "fare": 171
         },
         {
           "fromId": "448",
@@ -152135,7 +151343,7 @@
           "to": "Kanhangad (93)",
           "departure": "17:45",
           "arrival": "02:55",
-          "fare": 851
+          "fare": 907
         },
         {
           "fromId": "448",
@@ -152144,7 +151352,7 @@
           "to": "Kannur (13)",
           "departure": "17:45",
           "arrival": "01:55",
-          "fare": 679
+          "fare": 723
         },
         {
           "fromId": "448",
@@ -152153,7 +151361,7 @@
           "to": "Kozhikode (11)",
           "departure": "17:45",
           "arrival": "00:05",
-          "fare": 521
+          "fare": 555
         },
         {
           "fromId": "448",
@@ -152162,7 +151370,7 @@
           "to": "Payyanur",
           "departure": "17:45",
           "arrival": "02:35",
-          "fare": 746
+          "fare": 795
         },
         {
           "fromId": "448",
@@ -152171,7 +151379,7 @@
           "to": "Thalassery (91)",
           "departure": "17:45",
           "arrival": "01:15",
-          "fare": 679
+          "fare": 723
         },
         {
           "fromId": "448",
@@ -152180,7 +151388,7 @@
           "to": "Thrissur (8)",
           "departure": "17:45",
           "arrival": "20:55",
-          "fare": 296
+          "fare": 315
         },
         {
           "fromId": "471",
@@ -152261,7 +151469,7 @@
           "to": "Aluva (70)",
           "departure": "14:50",
           "arrival": "19:35",
-          "fare": 461
+          "fare": 491
         },
         {
           "fromId": "444",
@@ -152270,7 +151478,7 @@
           "to": "Chalakudy (75)",
           "departure": "14:50",
           "arrival": "20:10",
-          "fare": 484
+          "fare": 515
         },
         {
           "fromId": "444",
@@ -152279,7 +151487,7 @@
           "to": "Cherthala (49)",
           "departure": "14:50",
           "arrival": "18:10",
-          "fare": 401
+          "fare": 427
         },
         {
           "fromId": "444",
@@ -152288,7 +151496,7 @@
           "to": "Ernakulam (7)",
           "departure": "14:50",
           "arrival": "19:10",
-          "fare": 401
+          "fare": 427
         },
         {
           "fromId": "444",
@@ -152297,7 +151505,7 @@
           "to": "Kanhangad (93)",
           "departure": "14:50",
           "arrival": "02:55",
-          "fare": 1091
+          "fare": 1163
         },
         {
           "fromId": "444",
@@ -152306,7 +151514,7 @@
           "to": "Kannur (13)",
           "departure": "14:50",
           "arrival": "01:55",
-          "fare": 919
+          "fare": 979
         },
         {
           "fromId": "444",
@@ -152333,7 +151541,7 @@
           "to": "Kozhikode (11)",
           "departure": "14:50",
           "arrival": "00:05",
-          "fare": 761
+          "fare": 811
         },
         {
           "fromId": "444",
@@ -152342,7 +151550,7 @@
           "to": "Payyanur",
           "departure": "14:50",
           "arrival": "02:35",
-          "fare": 986
+          "fare": 1051
         },
         {
           "fromId": "444",
@@ -152351,7 +151559,7 @@
           "to": "Thalassery (91)",
           "departure": "14:50",
           "arrival": "01:15",
-          "fare": 919
+          "fare": 979
         },
         {
           "fromId": "444",
@@ -152360,7 +151568,7 @@
           "to": "Thrissur (8)",
           "departure": "14:50",
           "arrival": "20:55",
-          "fare": 536
+          "fare": 571
         },
         {
           "fromId": "466",
@@ -152585,7 +151793,7 @@
           "to": "Aluva (70)",
           "departure": "16:50",
           "arrival": "19:35",
-          "fare": 304
+          "fare": 323
         },
         {
           "fromId": "446",
@@ -152594,7 +151802,7 @@
           "to": "Chalakudy (75)",
           "departure": "16:50",
           "arrival": "20:10",
-          "fare": 326
+          "fare": 347
         },
         {
           "fromId": "446",
@@ -152603,7 +151811,7 @@
           "to": "Cherthala (49)",
           "departure": "16:50",
           "arrival": "18:10",
-          "fare": 244
+          "fare": 259
         },
         {
           "fromId": "446",
@@ -152612,7 +151820,7 @@
           "to": "Ernakulam (7)",
           "departure": "16:50",
           "arrival": "19:10",
-          "fare": 244
+          "fare": 259
         },
         {
           "fromId": "446",
@@ -152621,7 +151829,7 @@
           "to": "Kanhangad (93)",
           "departure": "16:50",
           "arrival": "02:55",
-          "fare": 926
+          "fare": 987
         },
         {
           "fromId": "446",
@@ -152630,7 +151838,7 @@
           "to": "Kannur (13)",
           "departure": "16:50",
           "arrival": "01:55",
-          "fare": 754
+          "fare": 803
         },
         {
           "fromId": "446",
@@ -152639,7 +151847,7 @@
           "to": "Kozhikode (11)",
           "departure": "16:50",
           "arrival": "00:05",
-          "fare": 604
+          "fare": 643
         },
         {
           "fromId": "446",
@@ -152648,7 +151856,7 @@
           "to": "Payyanur",
           "departure": "16:50",
           "arrival": "02:35",
-          "fare": 821
+          "fare": 875
         },
         {
           "fromId": "446",
@@ -152657,7 +151865,7 @@
           "to": "Thalassery (91)",
           "departure": "16:50",
           "arrival": "01:15",
-          "fare": 754
+          "fare": 803
         },
         {
           "fromId": "446",
@@ -152666,7 +151874,7 @@
           "to": "Thrissur (8)",
           "departure": "16:50",
           "arrival": "20:55",
-          "fare": 379
+          "fare": 403
         },
         {
           "fromId": "445",
@@ -152684,7 +151892,7 @@
           "to": "Aluva (70)",
           "departure": "15:45",
           "arrival": "19:35",
-          "fare": 371
+          "fare": 395
         },
         {
           "fromId": "445",
@@ -152693,7 +151901,7 @@
           "to": "Chalakudy (75)",
           "departure": "15:45",
           "arrival": "20:10",
-          "fare": 394
+          "fare": 419
         },
         {
           "fromId": "445",
@@ -152702,7 +151910,7 @@
           "to": "Cherthala (49)",
           "departure": "15:45",
           "arrival": "18:10",
-          "fare": 311
+          "fare": 331
         },
         {
           "fromId": "445",
@@ -152711,7 +151919,7 @@
           "to": "Ernakulam (7)",
           "departure": "15:45",
           "arrival": "19:10",
-          "fare": 311
+          "fare": 331
         },
         {
           "fromId": "445",
@@ -152720,7 +151928,7 @@
           "to": "Kanhangad (93)",
           "departure": "15:45",
           "arrival": "02:55",
-          "fare": 994
+          "fare": 1059
         },
         {
           "fromId": "445",
@@ -152729,7 +151937,7 @@
           "to": "Kannur (13)",
           "departure": "15:45",
           "arrival": "01:55",
-          "fare": 821
+          "fare": 875
         },
         {
           "fromId": "445",
@@ -152747,7 +151955,7 @@
           "to": "Kozhikode (11)",
           "departure": "15:45",
           "arrival": "00:05",
-          "fare": 671
+          "fare": 715
         },
         {
           "fromId": "445",
@@ -152756,7 +151964,7 @@
           "to": "Payyanur",
           "departure": "15:45",
           "arrival": "02:35",
-          "fare": 889
+          "fare": 947
         },
         {
           "fromId": "445",
@@ -152765,7 +151973,7 @@
           "to": "Thalassery (91)",
           "departure": "15:45",
           "arrival": "01:15",
-          "fare": 821
+          "fare": 875
         },
         {
           "fromId": "445",
@@ -152774,7 +151982,7 @@
           "to": "Thrissur (8)",
           "departure": "15:45",
           "arrival": "20:55",
-          "fare": 446
+          "fare": 475
         },
         {
           "fromId": "1211",
@@ -152792,7 +152000,7 @@
           "to": "Aluva (70)",
           "departure": "13:15",
           "arrival": "19:35",
-          "fare": 521
+          "fare": 555
         },
         {
           "fromId": "1211",
@@ -152810,7 +152018,7 @@
           "to": "Chalakudy (75)",
           "departure": "13:15",
           "arrival": "20:10",
-          "fare": 551
+          "fare": 587
         },
         {
           "fromId": "1211",
@@ -152819,7 +152027,7 @@
           "to": "Cherthala (49)",
           "departure": "13:15",
           "arrival": "18:10",
-          "fare": 469
+          "fare": 499
         },
         {
           "fromId": "1211",
@@ -152828,7 +152036,7 @@
           "to": "Ernakulam (7)",
           "departure": "13:15",
           "arrival": "19:10",
-          "fare": 469
+          "fare": 499
         },
         {
           "fromId": "1211",
@@ -152837,7 +152045,7 @@
           "to": "Kanhangad (93)",
           "departure": "13:15",
           "arrival": "02:55",
-          "fare": 1151
+          "fare": 1227
         },
         {
           "fromId": "1211",
@@ -152846,7 +152054,7 @@
           "to": "Kannur (13)",
           "departure": "13:15",
           "arrival": "01:55",
-          "fare": 979
+          "fare": 1043
         },
         {
           "fromId": "1211",
@@ -152873,7 +152081,7 @@
           "to": "Kozhikode (11)",
           "departure": "13:15",
           "arrival": "00:05",
-          "fare": 821
+          "fare": 875
         },
         {
           "fromId": "1211",
@@ -152882,7 +152090,7 @@
           "to": "Payyanur",
           "departure": "13:15",
           "arrival": "02:35",
-          "fare": 1046
+          "fare": 1115
         },
         {
           "fromId": "1211",
@@ -152891,7 +152099,7 @@
           "to": "Thalassery (91)",
           "departure": "13:15",
           "arrival": "01:15",
-          "fare": 979
+          "fare": 1043
         },
         {
           "fromId": "1211",
@@ -152900,7 +152108,7 @@
           "to": "Thrissur (8)",
           "departure": "13:15",
           "arrival": "20:55",
-          "fare": 604
+          "fare": 643
         },
         {
           "fromId": "1211",
@@ -152963,7 +152171,7 @@
           "to": "Alappuzha (4)",
           "departure": "14:15",
           "arrival": "17:45",
-          "fare": 326
+          "fare": 347
         },
         {
           "fromId": "443",
@@ -152972,7 +152180,7 @@
           "to": "Aluva (70)",
           "departure": "14:15",
           "arrival": "19:35",
-          "fare": 491
+          "fare": 523
         },
         {
           "fromId": "443",
@@ -152990,7 +152198,7 @@
           "to": "Chalakudy (75)",
           "departure": "14:15",
           "arrival": "20:10",
-          "fare": 514
+          "fare": 547
         },
         {
           "fromId": "443",
@@ -152999,7 +152207,7 @@
           "to": "Cherthala (49)",
           "departure": "14:15",
           "arrival": "18:10",
-          "fare": 431
+          "fare": 459
         },
         {
           "fromId": "443",
@@ -153008,7 +152216,7 @@
           "to": "Ernakulam (7)",
           "departure": "14:15",
           "arrival": "19:10",
-          "fare": 431
+          "fare": 459
         },
         {
           "fromId": "443",
@@ -153017,7 +152225,7 @@
           "to": "Kanhangad (93)",
           "departure": "14:15",
           "arrival": "02:55",
-          "fare": 1121
+          "fare": 1195
         },
         {
           "fromId": "443",
@@ -153026,7 +152234,7 @@
           "to": "Kannur (13)",
           "departure": "14:15",
           "arrival": "01:55",
-          "fare": 949
+          "fare": 1011
         },
         {
           "fromId": "443",
@@ -153035,7 +152243,7 @@
           "to": "Kayamkulam (45)",
           "departure": "14:15",
           "arrival": "16:50",
-          "fare": 244
+          "fare": 259
         },
         {
           "fromId": "443",
@@ -153053,7 +152261,7 @@
           "to": "Kozhikode (11)",
           "departure": "14:15",
           "arrival": "00:05",
-          "fare": 791
+          "fare": 843
         },
         {
           "fromId": "443",
@@ -153062,7 +152270,7 @@
           "to": "Payyanur",
           "departure": "14:15",
           "arrival": "02:35",
-          "fare": 1016
+          "fare": 1083
         },
         {
           "fromId": "443",
@@ -153071,7 +152279,7 @@
           "to": "Thalassery (91)",
           "departure": "14:15",
           "arrival": "01:15",
-          "fare": 949
+          "fare": 1011
         },
         {
           "fromId": "443",
@@ -153080,7 +152288,7 @@
           "to": "Thrissur (8)",
           "departure": "14:15",
           "arrival": "20:55",
-          "fare": 566
+          "fare": 603
         }
       ]
     },
@@ -164087,7 +163295,7 @@
           "to": "Attingal (31)",
           "departure": "08:30",
           "arrival": "12:05",
-          "fare": 261
+          "fare": 260
         },
         {
           "fromId": "470",
@@ -164123,7 +163331,7 @@
           "to": "Alappuzha (4)",
           "departure": "07:49",
           "arrival": "08:55",
-          "fare": 126
+          "fare": 127
         },
         {
           "fromId": "449",
@@ -164213,7 +163421,7 @@
           "to": "Trivandrum (1)",
           "departure": "11:10",
           "arrival": "12:50",
-          "fare": 143
+          "fare": 142
         },
         {
           "fromId": "10072",
@@ -165461,7 +164669,7 @@
           "to": "Ernakulam (7)",
           "departure": "13:00",
           "arrival": "18:19",
-          "fare": 326
+          "fare": 327
         },
         {
           "fromId": "10080",
@@ -165578,7 +164786,7 @@
           "to": "Trivandrum (1)",
           "departure": "15:50",
           "arrival": "23:00",
-          "fare": 505
+          "fare": 504
         }
       ]
     },
@@ -168416,7 +167624,7 @@
       "arrangement": "3X2",
       "hasAC": false,
       "days": "SMTWTFS",
-      "status": "ACTIVE",
+      "status": "CANCELLED",
       "segments": [
         {
           "fromId": "448",
@@ -182243,7 +181451,7 @@
           "to": "Kollam (2)",
           "departure": "17:50",
           "arrival": "22:00",
-          "fare": 203
+          "fare": 202
         },
         {
           "fromId": "449",
@@ -182306,7 +181514,7 @@
           "to": "Attingal (31)",
           "departure": "13:45",
           "arrival": "23:00",
-          "fare": 425
+          "fare": 424
         },
         {
           "fromId": "462",
@@ -182360,7 +181568,7 @@
           "to": "Thrissur (8)",
           "departure": "13:45",
           "arrival": "15:40",
-          "fare": 101
+          "fare": 100
         },
         {
           "fromId": "462",
@@ -182432,7 +181640,7 @@
           "to": "Trivandrum (1)",
           "departure": "15:40",
           "arrival": "23:45",
-          "fare": 383
+          "fare": 382
         }
       ]
     },
@@ -185957,7 +185165,7 @@
           "to": "Attingal (31)",
           "departure": "03:10",
           "arrival": "05:25",
-          "fare": 277
+          "fare": 391
         },
         {
           "fromId": "448",
@@ -185966,7 +185174,7 @@
           "to": "Kayamkulam (45)",
           "departure": "03:10",
           "arrival": "04:10",
-          "fare": 130
+          "fare": 181
         },
         {
           "fromId": "448",
@@ -185975,7 +185183,7 @@
           "to": "Kollam (2)",
           "departure": "03:10",
           "arrival": "05:00",
-          "fare": 193
+          "fare": 271
         },
         {
           "fromId": "448",
@@ -185984,7 +185192,7 @@
           "to": "Neyyattinkara (18)",
           "departure": "03:10",
           "arrival": "07:10",
-          "fare": 333
+          "fare": 471
         },
         {
           "fromId": "448",
@@ -185993,34 +185201,34 @@
           "to": "Trivandrum (1)",
           "departure": "03:10",
           "arrival": "06:20",
-          "fare": 305
-        },
-        {
-          "fromId": "471",
-          "from": "Aluva (70)",
-          "toId": "448",
-          "to": "Alappuzha (4)",
-          "departure": "01:40",
-          "arrival": "03:10",
-          "fare": 207
-        },
-        {
-          "fromId": "471",
-          "from": "Aluva (70)",
-          "toId": "444",
-          "to": "Attingal (31)",
-          "departure": "01:40",
-          "arrival": "05:25",
           "fare": 431
         },
         {
           "fromId": "471",
           "from": "Aluva (70)",
+          "toId": "448",
+          "to": "Alappuzha (4)",
+          "departure": "01:40",
+          "arrival": "03:10",
+          "fare": 291
+        },
+        {
+          "fromId": "471",
+          "from": "Aluva (70)",
+          "toId": "444",
+          "to": "Attingal (31)",
+          "departure": "01:40",
+          "arrival": "05:25",
+          "fare": 611
+        },
+        {
+          "fromId": "471",
+          "from": "Aluva (70)",
           "toId": "470",
           "to": "Cherthala (49)",
           "departure": "01:40",
           "arrival": "02:50",
-          "fare": 207
+          "fare": 291
         },
         {
           "fromId": "471",
@@ -186029,7 +185237,7 @@
           "to": "Ernakulam (7)",
           "departure": "01:40",
           "arrival": "02:09",
-          "fare": 109
+          "fare": 151
         },
         {
           "fromId": "471",
@@ -186038,7 +185246,7 @@
           "to": "Kayamkulam (45)",
           "departure": "01:40",
           "arrival": "04:10",
-          "fare": 284
+          "fare": 401
         },
         {
           "fromId": "471",
@@ -186047,7 +185255,7 @@
           "to": "Kollam (2)",
           "departure": "01:40",
           "arrival": "05:00",
-          "fare": 347
+          "fare": 491
         },
         {
           "fromId": "471",
@@ -186056,7 +185264,7 @@
           "to": "Neyyattinkara (18)",
           "departure": "01:40",
           "arrival": "07:10",
-          "fare": 487
+          "fare": 691
         },
         {
           "fromId": "471",
@@ -186065,7 +185273,7 @@
           "to": "Trivandrum (1)",
           "departure": "01:40",
           "arrival": "06:20",
-          "fare": 459
+          "fare": 651
         },
         {
           "fromId": "444",
@@ -186074,7 +185282,7 @@
           "to": "Neyyattinkara (18)",
           "departure": "05:25",
           "arrival": "07:10",
-          "fare": 200
+          "fare": 281
         },
         {
           "fromId": "444",
@@ -186083,7 +185291,7 @@
           "to": "Trivandrum (1)",
           "departure": "05:25",
           "arrival": "06:20",
-          "fare": 165
+          "fare": 231
         },
         {
           "fromId": "466",
@@ -186092,7 +185300,7 @@
           "to": "Alappuzha (4)",
           "departure": "01:05",
           "arrival": "03:10",
-          "fare": 244
+          "fare": 321
         },
         {
           "fromId": "466",
@@ -186101,7 +185309,7 @@
           "to": "Aluva (70)",
           "departure": "01:05",
           "arrival": "01:40",
-          "fare": 130
+          "fare": 181
         },
         {
           "fromId": "466",
@@ -186110,7 +185318,7 @@
           "to": "Attingal (31)",
           "departure": "01:05",
           "arrival": "05:25",
-          "fare": 484
+          "fare": 641
         },
         {
           "fromId": "466",
@@ -186119,7 +185327,7 @@
           "to": "Cherthala (49)",
           "departure": "01:05",
           "arrival": "02:50",
-          "fare": 244
+          "fare": 321
         },
         {
           "fromId": "466",
@@ -186128,7 +185336,7 @@
           "to": "Ernakulam (7)",
           "departure": "01:05",
           "arrival": "02:09",
-          "fare": 139
+          "fare": 181
         },
         {
           "fromId": "466",
@@ -186137,7 +185345,7 @@
           "to": "Kayamkulam (45)",
           "departure": "01:05",
           "arrival": "04:10",
-          "fare": 326
+          "fare": 431
         },
         {
           "fromId": "466",
@@ -186146,7 +185354,7 @@
           "to": "Kollam (2)",
           "departure": "01:05",
           "arrival": "05:00",
-          "fare": 394
+          "fare": 521
         },
         {
           "fromId": "466",
@@ -186155,7 +185363,7 @@
           "to": "Neyyattinkara (18)",
           "departure": "01:05",
           "arrival": "07:10",
-          "fare": 551
+          "fare": 731
         },
         {
           "fromId": "466",
@@ -186164,7 +185372,7 @@
           "to": "Trivandrum (1)",
           "departure": "01:05",
           "arrival": "06:20",
-          "fare": 514
+          "fare": 681
         },
         {
           "fromId": "470",
@@ -186173,7 +185381,7 @@
           "to": "Alappuzha (4)",
           "departure": "02:50",
           "arrival": "03:10",
-          "fare": 151
+          "fare": 211
         },
         {
           "fromId": "470",
@@ -186182,7 +185390,7 @@
           "to": "Attingal (31)",
           "departure": "02:50",
           "arrival": "05:25",
-          "fare": 375
+          "fare": 531
         },
         {
           "fromId": "470",
@@ -186191,7 +185399,7 @@
           "to": "Kayamkulam (45)",
           "departure": "02:50",
           "arrival": "04:10",
-          "fare": 228
+          "fare": 321
         },
         {
           "fromId": "470",
@@ -186200,7 +185408,7 @@
           "to": "Kollam (2)",
           "departure": "02:50",
           "arrival": "05:00",
-          "fare": 291
+          "fare": 411
         },
         {
           "fromId": "470",
@@ -186209,7 +185417,7 @@
           "to": "Neyyattinkara (18)",
           "departure": "02:50",
           "arrival": "07:10",
-          "fare": 438
+          "fare": 621
         },
         {
           "fromId": "470",
@@ -186218,7 +185426,7 @@
           "to": "Trivandrum (1)",
           "departure": "02:50",
           "arrival": "06:20",
-          "fare": 403
+          "fare": 571
         },
         {
           "fromId": "449",
@@ -186227,7 +185435,7 @@
           "to": "Alappuzha (4)",
           "departure": "02:09",
           "arrival": "03:10",
-          "fare": 151
+          "fare": 211
         },
         {
           "fromId": "449",
@@ -186236,7 +185444,7 @@
           "to": "Attingal (31)",
           "departure": "02:09",
           "arrival": "05:25",
-          "fare": 375
+          "fare": 531
         },
         {
           "fromId": "449",
@@ -186245,7 +185453,7 @@
           "to": "Cherthala (49)",
           "departure": "02:09",
           "arrival": "02:50",
-          "fare": 151
+          "fare": 211
         },
         {
           "fromId": "449",
@@ -186254,7 +185462,7 @@
           "to": "Kayamkulam (45)",
           "departure": "02:09",
           "arrival": "04:10",
-          "fare": 228
+          "fare": 321
         },
         {
           "fromId": "449",
@@ -186263,7 +185471,7 @@
           "to": "Kollam (2)",
           "departure": "02:09",
           "arrival": "05:00",
-          "fare": 291
+          "fare": 411
         },
         {
           "fromId": "449",
@@ -186272,7 +185480,7 @@
           "to": "Neyyattinkara (18)",
           "departure": "02:09",
           "arrival": "07:10",
-          "fare": 438
+          "fare": 621
         },
         {
           "fromId": "449",
@@ -186281,7 +185489,7 @@
           "to": "Trivandrum (1)",
           "departure": "02:09",
           "arrival": "06:20",
-          "fare": 403
+          "fare": 571
         },
         {
           "fromId": "446",
@@ -186290,7 +185498,7 @@
           "to": "Attingal (31)",
           "departure": "04:10",
           "arrival": "05:25",
-          "fare": 200
+          "fare": 281
         },
         {
           "fromId": "446",
@@ -186299,7 +185507,7 @@
           "to": "Kollam (2)",
           "departure": "04:10",
           "arrival": "05:00",
-          "fare": 116
+          "fare": 161
         },
         {
           "fromId": "446",
@@ -186308,7 +185516,7 @@
           "to": "Neyyattinkara (18)",
           "departure": "04:10",
           "arrival": "07:10",
-          "fare": 263
+          "fare": 371
         },
         {
           "fromId": "446",
@@ -186317,7 +185525,7 @@
           "to": "Trivandrum (1)",
           "departure": "04:10",
           "arrival": "06:20",
-          "fare": 228
+          "fare": 321
         },
         {
           "fromId": "445",
@@ -186326,52 +185534,52 @@
           "to": "Attingal (31)",
           "departure": "05:00",
           "arrival": "05:25",
-          "fare": 137
-        },
-        {
-          "fromId": "445",
-          "from": "Kollam (2)",
-          "toId": "1211",
-          "to": "Neyyattinkara (18)",
-          "departure": "05:00",
-          "arrival": "07:10",
-          "fare": 200
-        },
-        {
-          "fromId": "445",
-          "from": "Kollam (2)",
-          "toId": "443",
-          "to": "Trivandrum (1)",
-          "departure": "05:00",
-          "arrival": "06:20",
-          "fare": 165
-        },
-        {
-          "fromId": "506",
-          "from": "Thrissur (8)",
-          "toId": "448",
-          "to": "Alappuzha (4)",
-          "departure": "00:30",
-          "arrival": "03:10",
-          "fare": 296
-        },
-        {
-          "fromId": "506",
-          "from": "Thrissur (8)",
-          "toId": "471",
-          "to": "Aluva (70)",
-          "departure": "00:30",
-          "arrival": "01:40",
           "fare": 191
         },
         {
+          "fromId": "445",
+          "from": "Kollam (2)",
+          "toId": "1211",
+          "to": "Neyyattinkara (18)",
+          "departure": "05:00",
+          "arrival": "07:10",
+          "fare": 281
+        },
+        {
+          "fromId": "445",
+          "from": "Kollam (2)",
+          "toId": "443",
+          "to": "Trivandrum (1)",
+          "departure": "05:00",
+          "arrival": "06:20",
+          "fare": 231
+        },
+        {
+          "fromId": "506",
+          "from": "Thrissur (8)",
+          "toId": "448",
+          "to": "Alappuzha (4)",
+          "departure": "00:30",
+          "arrival": "03:10",
+          "fare": 391
+        },
+        {
+          "fromId": "506",
+          "from": "Thrissur (8)",
+          "toId": "471",
+          "to": "Aluva (70)",
+          "departure": "00:30",
+          "arrival": "01:40",
+          "fare": 251
+        },
+        {
           "fromId": "506",
           "from": "Thrissur (8)",
           "toId": "444",
           "to": "Attingal (31)",
           "departure": "00:30",
           "arrival": "05:25",
-          "fare": 536
+          "fare": 711
         },
         {
           "fromId": "506",
@@ -186380,7 +185588,7 @@
           "to": "Chalakudy (75)",
           "departure": "00:30",
           "arrival": "01:05",
-          "fare": 109
+          "fare": 141
         },
         {
           "fromId": "506",
@@ -186389,7 +185597,7 @@
           "to": "Cherthala (49)",
           "departure": "00:30",
           "arrival": "02:50",
-          "fare": 296
+          "fare": 391
         },
         {
           "fromId": "506",
@@ -186398,7 +185606,7 @@
           "to": "Ernakulam (7)",
           "departure": "00:30",
           "arrival": "02:09",
-          "fare": 191
+          "fare": 251
         },
         {
           "fromId": "506",
@@ -186407,7 +185615,7 @@
           "to": "Kayamkulam (45)",
           "departure": "00:30",
           "arrival": "04:10",
-          "fare": 379
+          "fare": 501
         },
         {
           "fromId": "506",
@@ -186416,7 +185624,7 @@
           "to": "Kollam (2)",
           "departure": "00:30",
           "arrival": "05:00",
-          "fare": 446
+          "fare": 591
         },
         {
           "fromId": "506",
@@ -186425,7 +185633,7 @@
           "to": "Neyyattinkara (18)",
           "departure": "00:30",
           "arrival": "07:10",
-          "fare": 604
+          "fare": 801
         },
         {
           "fromId": "506",
@@ -186434,7 +185642,7 @@
           "to": "Trivandrum (1)",
           "departure": "00:30",
           "arrival": "06:20",
-          "fare": 566
+          "fare": 751
         },
         {
           "fromId": "443",
@@ -186443,7 +185651,7 @@
           "to": "Neyyattinkara (18)",
           "departure": "06:20",
           "arrival": "07:10",
-          "fare": 81
+          "fare": 111
         }
       ]
     },
@@ -186611,7 +185819,7 @@
           "to": "Chalakudy (75)",
           "departure": "22:45",
           "arrival": "01:05",
-          "fare": 244
+          "fare": 259
         },
         {
           "fromId": "448",
@@ -186629,7 +185837,7 @@
           "to": "Kalpetta (89)",
           "departure": "22:45",
           "arrival": "05:55",
-          "fare": 649
+          "fare": 691
         },
         {
           "fromId": "448",
@@ -186638,7 +185846,7 @@
           "to": "Kozhikode (11)",
           "departure": "22:45",
           "arrival": "04:20",
-          "fare": 521
+          "fare": 555
         },
         {
           "fromId": "448",
@@ -186647,7 +185855,7 @@
           "to": "Thrissur (8)",
           "departure": "22:45",
           "arrival": "01:55",
-          "fare": 296
+          "fare": 315
         },
         {
           "fromId": "466",
@@ -186674,7 +185882,7 @@
           "to": "Thrissur (8)",
           "departure": "01:05",
           "arrival": "01:55",
-          "fare": 102
+          "fare": 109
         },
         {
           "fromId": "449",
@@ -186728,7 +185936,7 @@
           "to": "Chalakudy (75)",
           "departure": "22:05",
           "arrival": "01:05",
-          "fare": 326
+          "fare": 347
         },
         {
           "fromId": "446",
@@ -186746,7 +185954,7 @@
           "to": "Kalpetta (89)",
           "departure": "22:05",
           "arrival": "05:55",
-          "fare": 731
+          "fare": 779
         },
         {
           "fromId": "446",
@@ -186755,7 +185963,7 @@
           "to": "Kozhikode (11)",
           "departure": "22:05",
           "arrival": "04:20",
-          "fare": 604
+          "fare": 643
         },
         {
           "fromId": "446",
@@ -186764,7 +185972,7 @@
           "to": "Thrissur (8)",
           "departure": "22:05",
           "arrival": "01:55",
-          "fare": 379
+          "fare": 403
         },
         {
           "fromId": "445",
@@ -186782,7 +185990,7 @@
           "to": "Chalakudy (75)",
           "departure": "21:20",
           "arrival": "01:05",
-          "fare": 394
+          "fare": 419
         },
         {
           "fromId": "445",
@@ -186800,7 +186008,7 @@
           "to": "Kalpetta (89)",
           "departure": "21:20",
           "arrival": "05:55",
-          "fare": 799
+          "fare": 851
         },
         {
           "fromId": "445",
@@ -186818,7 +186026,7 @@
           "to": "Kozhikode (11)",
           "departure": "21:20",
           "arrival": "04:20",
-          "fare": 671
+          "fare": 715
         },
         {
           "fromId": "445",
@@ -186827,7 +186035,7 @@
           "to": "Thrissur (8)",
           "departure": "21:20",
           "arrival": "01:55",
-          "fare": 446
+          "fare": 475
         },
         {
           "fromId": "10072",
@@ -186836,7 +186044,7 @@
           "to": "Kalpetta (89)",
           "departure": "04:20",
           "arrival": "05:55",
-          "fare": 172
+          "fare": 184
         },
         {
           "fromId": "506",
@@ -186872,7 +186080,7 @@
           "to": "Chalakudy (75)",
           "departure": "20:00",
           "arrival": "01:05",
-          "fare": 514
+          "fare": 547
         },
         {
           "fromId": "443",
@@ -186917,7 +186125,7 @@
           "to": "Kozhikode (11)",
           "departure": "20:00",
           "arrival": "04:20",
-          "fare": 791
+          "fare": 843
         },
         {
           "fromId": "443",
@@ -186926,7 +186134,7 @@
           "to": "Thrissur (8)",
           "departure": "20:00",
           "arrival": "01:55",
-          "fare": 566
+          "fare": 603
         }
       ]
     },
@@ -186975,51 +186183,6 @@
           "departure": "23:40",
           "arrival": "02:50",
           "fare": 501
-        },
-        {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "10072",
-          "to": "Kozhikode (11)",
-          "departure": "02:05",
-          "arrival": "05:45",
-          "fare": 361
-        },
-        {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "506",
-          "to": "Thrissur (8)",
-          "departure": "02:05",
-          "arrival": "02:50",
-          "fare": 361
-        },
-        {
-          "fromId": "449",
-          "from": "Ernakulam (7)",
-          "toId": "466",
-          "to": "Chalakudy (75)",
-          "departure": "00:54",
-          "arrival": "02:05",
-          "fare": 361
-        },
-        {
-          "fromId": "449",
-          "from": "Ernakulam (7)",
-          "toId": "10072",
-          "to": "Kozhikode (11)",
-          "departure": "00:54",
-          "arrival": "05:45",
-          "fare": 360
-        },
-        {
-          "fromId": "449",
-          "from": "Ernakulam (7)",
-          "toId": "506",
-          "to": "Thrissur (8)",
-          "departure": "00:54",
-          "arrival": "02:50",
-          "fare": 360
         },
         {
           "fromId": "446",
@@ -188708,7 +187871,7 @@
       "arrangement": "3X2",
       "hasAC": false,
       "days": "SMTWTFS",
-      "status": "ACTIVE",
+      "status": "CANCELLED",
       "segments": [
         {
           "fromId": "448",
@@ -196016,7 +195179,7 @@
           "to": "Kayamkulam (45)",
           "departure": "04:25",
           "arrival": "05:05",
-          "fare": 130
+          "fare": 139
         },
         {
           "fromId": "448",
@@ -196025,7 +195188,7 @@
           "to": "Kollam (2)",
           "departure": "04:25",
           "arrival": "06:00",
-          "fare": 193
+          "fare": 206
         },
         {
           "fromId": "448",
@@ -196034,7 +195197,7 @@
           "to": "Trivandrum (1)",
           "departure": "04:25",
           "arrival": "07:15",
-          "fare": 305
+          "fare": 326
         },
         {
           "fromId": "466",
@@ -196088,7 +195251,7 @@
           "to": "Alappuzha (4)",
           "departure": "03:15",
           "arrival": "04:25",
-          "fare": 151
+          "fare": 161
         },
         {
           "fromId": "449",
@@ -196097,7 +195260,7 @@
           "to": "Kayamkulam (45)",
           "departure": "03:15",
           "arrival": "05:05",
-          "fare": 228
+          "fare": 244
         },
         {
           "fromId": "449",
@@ -196106,7 +195269,7 @@
           "to": "Kollam (2)",
           "departure": "03:15",
           "arrival": "06:00",
-          "fare": 291
+          "fare": 311
         },
         {
           "fromId": "449",
@@ -196115,7 +195278,7 @@
           "to": "Trivandrum (1)",
           "departure": "03:15",
           "arrival": "07:15",
-          "fare": 403
+          "fare": 431
         },
         {
           "fromId": "2089",
@@ -196124,7 +195287,7 @@
           "to": "Alappuzha (4)",
           "departure": "21:30",
           "arrival": "04:25",
-          "fare": 649
+          "fare": 691
         },
         {
           "fromId": "2089",
@@ -196142,7 +195305,7 @@
           "to": "Ernakulam (7)",
           "departure": "21:30",
           "arrival": "03:15",
-          "fare": 544
+          "fare": 579
         },
         {
           "fromId": "2089",
@@ -196151,7 +195314,7 @@
           "to": "Kayamkulam (45)",
           "departure": "21:30",
           "arrival": "05:05",
-          "fare": 731
+          "fare": 779
         },
         {
           "fromId": "2089",
@@ -196160,7 +195323,7 @@
           "to": "Kollam (2)",
           "departure": "21:30",
           "arrival": "06:00",
-          "fare": 799
+          "fare": 851
         },
         {
           "fromId": "2089",
@@ -196187,7 +195350,7 @@
           "to": "Trivandrum (1)",
           "departure": "21:30",
           "arrival": "07:15",
-          "fare": 919
+          "fare": 979
         },
         {
           "fromId": "446",
@@ -196223,7 +195386,7 @@
           "to": "Alappuzha (4)",
           "departure": "23:15",
           "arrival": "04:25",
-          "fare": 521
+          "fare": 555
         },
         {
           "fromId": "10072",
@@ -196241,7 +195404,7 @@
           "to": "Ernakulam (7)",
           "departure": "23:15",
           "arrival": "03:15",
-          "fare": 416
+          "fare": 443
         },
         {
           "fromId": "10072",
@@ -196250,7 +195413,7 @@
           "to": "Kayamkulam (45)",
           "departure": "23:15",
           "arrival": "05:05",
-          "fare": 604
+          "fare": 643
         },
         {
           "fromId": "10072",
@@ -196259,7 +195422,7 @@
           "to": "Kollam (2)",
           "departure": "23:15",
           "arrival": "06:00",
-          "fare": 671
+          "fare": 715
         },
         {
           "fromId": "10072",
@@ -196277,7 +195440,7 @@
           "to": "Trivandrum (1)",
           "departure": "23:15",
           "arrival": "07:15",
-          "fare": 791
+          "fare": 843
         },
         {
           "fromId": "506",
@@ -196475,51 +195638,6 @@
           "fare": 381
         },
         {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "448",
-          "to": "Alappuzha (4)",
-          "departure": "23:55",
-          "arrival": "02:10",
-          "fare": 501
-        },
-        {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "449",
-          "to": "Ernakulam (7)",
-          "departure": "23:55",
-          "arrival": "00:54",
-          "fare": 501
-        },
-        {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "446",
-          "to": "Kayamkulam (45)",
-          "departure": "23:55",
-          "arrival": "03:10",
-          "fare": 501
-        },
-        {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "445",
-          "to": "Kollam (2)",
-          "departure": "23:55",
-          "arrival": "04:05",
-          "fare": 501
-        },
-        {
-          "fromId": "466",
-          "from": "Chalakudy (75)",
-          "toId": "443",
-          "to": "Trivandrum (1)",
-          "departure": "23:55",
-          "arrival": "05:40",
-          "fare": 501
-        },
-        {
           "fromId": "449",
           "from": "Ernakulam (7)",
           "toId": "448",
@@ -196581,114 +195699,6 @@
           "departure": "04:05",
           "arrival": "05:40",
           "fare": 380
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "448",
-          "to": "Alappuzha (4)",
-          "departure": "20:21",
-          "arrival": "02:10",
-          "fare": 701
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "466",
-          "to": "Chalakudy (75)",
-          "departure": "20:21",
-          "arrival": "23:55",
-          "fare": 361
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "449",
-          "to": "Ernakulam (7)",
-          "departure": "20:21",
-          "arrival": "00:54",
-          "fare": 360
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "446",
-          "to": "Kayamkulam (45)",
-          "departure": "20:21",
-          "arrival": "03:10",
-          "fare": 700
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "445",
-          "to": "Kollam (2)",
-          "departure": "20:21",
-          "arrival": "04:05",
-          "fare": 700
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "506",
-          "to": "Thrissur (8)",
-          "departure": "20:21",
-          "arrival": "23:15",
-          "fare": 241
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "443",
-          "to": "Trivandrum (1)",
-          "departure": "20:21",
-          "arrival": "05:40",
-          "fare": 700
-        },
-        {
-          "fromId": "506",
-          "from": "Thrissur (8)",
-          "toId": "448",
-          "to": "Alappuzha (4)",
-          "departure": "23:15",
-          "arrival": "02:10",
-          "fare": 501
-        },
-        {
-          "fromId": "506",
-          "from": "Thrissur (8)",
-          "toId": "466",
-          "to": "Chalakudy (75)",
-          "departure": "23:15",
-          "arrival": "23:55",
-          "fare": 501
-        },
-        {
-          "fromId": "506",
-          "from": "Thrissur (8)",
-          "toId": "449",
-          "to": "Ernakulam (7)",
-          "departure": "23:15",
-          "arrival": "00:54",
-          "fare": 501
-        },
-        {
-          "fromId": "506",
-          "from": "Thrissur (8)",
-          "toId": "446",
-          "to": "Kayamkulam (45)",
-          "departure": "23:15",
-          "arrival": "03:10",
-          "fare": 501
-        },
-        {
-          "fromId": "506",
-          "from": "Thrissur (8)",
-          "toId": "445",
-          "to": "Kollam (2)",
-          "departure": "23:15",
-          "arrival": "04:05",
-          "fare": 500
         }
       ]
     },
@@ -199763,7 +198773,7 @@
           "to": "Alappuzha (4)",
           "departure": "17:30",
           "arrival": "19:05",
-          "fare": 505
+          "fare": 506
         },
         {
           "fromId": "449",
@@ -202910,7 +201920,7 @@
           "to": "Kozhikode (11)",
           "departure": "07:00",
           "arrival": "12:35",
-          "fare": 363
+          "fare": 362
         },
         {
           "fromId": "449",
@@ -202955,7 +201965,7 @@
           "to": "Kozhikode University",
           "departure": "09:05",
           "arrival": "12:00",
-          "fare": 201
+          "fare": 200
         }
       ]
     },
@@ -204296,7 +203306,7 @@
           "to": "Chalakudy (75)",
           "departure": "02:00",
           "arrival": "03:25",
-          "fare": 101
+          "fare": 100
         },
         {
           "fromId": "449",
@@ -204371,7 +203381,7 @@
           "to": "Kozhikode (11)",
           "departure": "05:55",
           "arrival": "10:50",
-          "fare": 367
+          "fare": 366
         },
         {
           "fromId": "471",
@@ -204443,7 +203453,7 @@
           "to": "Kozhikode (11)",
           "departure": "05:30",
           "arrival": "10:50",
-          "fare": 401
+          "fare": 400
         },
         {
           "fromId": "449",
@@ -204479,7 +203489,7 @@
           "to": "Kozhikode (11)",
           "departure": "07:30",
           "arrival": "10:50",
-          "fare": 261
+          "fare": 260
         },
         {
           "fromId": "506",
@@ -205514,7 +204524,7 @@
           "to": "Thrissur (8)",
           "departure": "14:25",
           "arrival": "16:10",
-          "fare": 123
+          "fare": 122
         },
         {
           "fromId": "466",
@@ -205568,7 +204578,7 @@
           "to": "Kozhikode (11)",
           "departure": "14:00",
           "arrival": "19:15",
-          "fare": 363
+          "fare": 362
         },
         {
           "fromId": "449",
@@ -207509,7 +206519,7 @@
           "to": "Thrissur (8)",
           "departure": "10:55",
           "arrival": "12:30",
-          "fare": 123
+          "fare": 122
         },
         {
           "fromId": "466",
@@ -211811,7 +210821,7 @@
           "to": "Ernakulam (7)",
           "departure": "16:25",
           "arrival": "22:00",
-          "fare": 326
+          "fare": 327
         },
         {
           "fromId": "10080",
@@ -213014,7 +212024,7 @@
           "to": "Thrissur (8)",
           "departure": "15:00",
           "arrival": "18:05",
-          "fare": 221
+          "fare": 220
         },
         {
           "fromId": "10080",
@@ -213401,7 +212411,7 @@
           "to": "Aluva (70)",
           "departure": "08:30",
           "arrival": "09:45",
-          "fare": 68
+          "fare": 67
         },
         {
           "fromId": "466",
@@ -226571,7 +225581,7 @@
           "to": "Chengannur (50)",
           "departure": "01:25",
           "arrival": "04:45",
-          "fare": 199
+          "fare": 261
         },
         {
           "fromId": "466",
@@ -226580,7 +225590,7 @@
           "to": "Kottarakkara",
           "departure": "01:25",
           "arrival": "05:40",
-          "fare": 251
+          "fare": 331
         },
         {
           "fromId": "466",
@@ -226589,7 +225599,7 @@
           "to": "Kottayam (5)",
           "departure": "01:25",
           "arrival": "03:55",
-          "fare": 161
+          "fare": 211
         },
         {
           "fromId": "466",
@@ -226598,7 +225608,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "01:25",
           "arrival": "02:25",
-          "fare": 94
+          "fare": 121
         },
         {
           "fromId": "466",
@@ -226607,7 +225617,7 @@
           "to": "Perumbavoor (69)",
           "departure": "01:25",
           "arrival": "01:55",
-          "fare": 65
+          "fare": 85
         },
         {
           "fromId": "466",
@@ -226616,7 +225626,7 @@
           "to": "Trivandrum (1)",
           "departure": "01:25",
           "arrival": "07:15",
-          "fare": 326
+          "fare": 431
         },
         {
           "fromId": "436",
@@ -226625,7 +225635,7 @@
           "to": "Kottarakkara",
           "departure": "04:45",
           "arrival": "05:40",
-          "fare": 86
+          "fare": 111
         },
         {
           "fromId": "436",
@@ -226634,7 +225644,7 @@
           "to": "Trivandrum (1)",
           "departure": "04:45",
           "arrival": "07:15",
-          "fare": 169
+          "fare": 221
         },
         {
           "fromId": "2089",
@@ -226724,7 +225734,7 @@
           "to": "Trivandrum (1)",
           "departure": "05:40",
           "arrival": "07:15",
-          "fare": 109
+          "fare": 151
         },
         {
           "fromId": "439",
@@ -226733,7 +225743,7 @@
           "to": "Chengannur (50)",
           "departure": "03:55",
           "arrival": "04:45",
-          "fare": 73
+          "fare": 95
         },
         {
           "fromId": "439",
@@ -226742,7 +225752,7 @@
           "to": "Kottarakkara",
           "departure": "03:55",
           "arrival": "05:40",
-          "fare": 124
+          "fare": 161
         },
         {
           "fromId": "439",
@@ -226751,7 +225761,7 @@
           "to": "Trivandrum (1)",
           "departure": "03:55",
           "arrival": "07:15",
-          "fare": 206
+          "fare": 271
         },
         {
           "fromId": "10072",
@@ -226832,7 +225842,7 @@
           "to": "Chengannur (50)",
           "departure": "02:25",
           "arrival": "04:45",
-          "fare": 139
+          "fare": 181
         },
         {
           "fromId": "440",
@@ -226841,7 +225851,7 @@
           "to": "Kottarakkara",
           "departure": "02:25",
           "arrival": "05:40",
-          "fare": 191
+          "fare": 251
         },
         {
           "fromId": "440",
@@ -226850,7 +225860,7 @@
           "to": "Kottayam (5)",
           "departure": "02:25",
           "arrival": "03:55",
-          "fare": 101
+          "fare": 131
         },
         {
           "fromId": "440",
@@ -226859,7 +225869,7 @@
           "to": "Trivandrum (1)",
           "departure": "02:25",
           "arrival": "07:15",
-          "fare": 274
+          "fare": 361
         },
         {
           "fromId": "441",
@@ -226868,7 +225878,7 @@
           "to": "Chengannur (50)",
           "departure": "01:55",
           "arrival": "04:45",
-          "fare": 161
+          "fare": 211
         },
         {
           "fromId": "441",
@@ -226877,7 +225887,7 @@
           "to": "Kottarakkara",
           "departure": "01:55",
           "arrival": "05:40",
-          "fare": 214
+          "fare": 281
         },
         {
           "fromId": "441",
@@ -226886,7 +225896,7 @@
           "to": "Kottayam (5)",
           "departure": "01:55",
           "arrival": "03:55",
-          "fare": 124
+          "fare": 161
         },
         {
           "fromId": "441",
@@ -226895,7 +225905,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "01:55",
           "arrival": "02:25",
-          "fare": 49
+          "fare": 64
         },
         {
           "fromId": "441",
@@ -226904,7 +225914,7 @@
           "to": "Trivandrum (1)",
           "departure": "01:55",
           "arrival": "07:15",
-          "fare": 296
+          "fare": 391
         },
         {
           "fromId": "506",
@@ -226913,7 +225923,7 @@
           "to": "Chalakudy (75)",
           "departure": "00:45",
           "arrival": "01:25",
-          "fare": 65
+          "fare": 85
         },
         {
           "fromId": "506",
@@ -226922,7 +225932,7 @@
           "to": "Chengannur (50)",
           "departure": "00:45",
           "arrival": "04:45",
-          "fare": 229
+          "fare": 301
         },
         {
           "fromId": "506",
@@ -226931,7 +225941,7 @@
           "to": "Kottarakkara",
           "departure": "00:45",
           "arrival": "05:40",
-          "fare": 281
+          "fare": 371
         },
         {
           "fromId": "506",
@@ -226940,7 +225950,7 @@
           "to": "Kottayam (5)",
           "departure": "00:45",
           "arrival": "03:55",
-          "fare": 191
+          "fare": 251
         },
         {
           "fromId": "506",
@@ -226949,7 +225959,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "00:45",
           "arrival": "02:25",
-          "fare": 124
+          "fare": 161
         },
         {
           "fromId": "506",
@@ -226958,7 +225968,7 @@
           "to": "Perumbavoor (69)",
           "departure": "00:45",
           "arrival": "01:55",
-          "fare": 101
+          "fare": 131
         },
         {
           "fromId": "506",
@@ -226967,7 +225977,7 @@
           "to": "Trivandrum (1)",
           "departure": "00:45",
           "arrival": "07:15",
-          "fare": 364
+          "fare": 481
         }
       ]
     },
@@ -226988,7 +225998,7 @@
           "to": "Chengannur (50)",
           "departure": "02:22",
           "arrival": "05:52",
-          "fare": 319
+          "fare": 341
         },
         {
           "fromId": "466",
@@ -226997,7 +226007,7 @@
           "to": "Kottarakkara",
           "departure": "02:22",
           "arrival": "07:07",
-          "fare": 396
+          "fare": 424
         },
         {
           "fromId": "466",
@@ -227006,7 +226016,7 @@
           "to": "Kottayam (5)",
           "departure": "02:22",
           "arrival": "04:47",
-          "fare": 256
+          "fare": 274
         },
         {
           "fromId": "466",
@@ -227015,7 +226025,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "02:22",
           "arrival": "03:32",
-          "fare": 158
+          "fare": 169
         },
         {
           "fromId": "466",
@@ -227033,7 +226043,7 @@
           "to": "Trivandrum (1)",
           "departure": "02:22",
           "arrival": "08:47",
-          "fare": 522
+          "fare": 559
         },
         {
           "fromId": "436",
@@ -227096,7 +226106,7 @@
           "to": "Chengannur (50)",
           "departure": "03:32",
           "arrival": "05:52",
-          "fare": 235
+          "fare": 251
         },
         {
           "fromId": "440",
@@ -227105,7 +226115,7 @@
           "to": "Kottarakkara",
           "departure": "03:32",
           "arrival": "07:07",
-          "fare": 312
+          "fare": 334
         },
         {
           "fromId": "440",
@@ -227114,7 +226124,7 @@
           "to": "Kottayam (5)",
           "departure": "03:32",
           "arrival": "04:47",
-          "fare": 172
+          "fare": 184
         },
         {
           "fromId": "440",
@@ -227123,7 +226133,7 @@
           "to": "Trivandrum (1)",
           "departure": "03:32",
           "arrival": "08:47",
-          "fare": 438
+          "fare": 469
         },
         {
           "fromId": "462",
@@ -227132,7 +226142,7 @@
           "to": "Chalakudy (75)",
           "departure": "00:47",
           "arrival": "02:22",
-          "fare": 242
+          "fare": 259
         },
         {
           "fromId": "462",
@@ -227141,7 +226151,7 @@
           "to": "Chengannur (50)",
           "departure": "00:47",
           "arrival": "05:52",
-          "fare": 494
+          "fare": 529
         },
         {
           "fromId": "462",
@@ -227150,7 +226160,7 @@
           "to": "Kottarakkara",
           "departure": "00:47",
           "arrival": "07:07",
-          "fare": 571
+          "fare": 611
         },
         {
           "fromId": "462",
@@ -227159,7 +226169,7 @@
           "to": "Kottayam (5)",
           "departure": "00:47",
           "arrival": "04:47",
-          "fare": 431
+          "fare": 461
         },
         {
           "fromId": "462",
@@ -227168,7 +226178,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "00:47",
           "arrival": "03:32",
-          "fare": 333
+          "fare": 356
         },
         {
           "fromId": "462",
@@ -227177,7 +226187,7 @@
           "to": "Perumbavoor (69)",
           "departure": "00:47",
           "arrival": "03:07",
-          "fare": 298
+          "fare": 319
         },
         {
           "fromId": "462",
@@ -227186,7 +226196,7 @@
           "to": "Thrissur (8)",
           "departure": "00:47",
           "arrival": "01:57",
-          "fare": 193
+          "fare": 206
         },
         {
           "fromId": "462",
@@ -227195,7 +226205,7 @@
           "to": "Trivandrum (1)",
           "departure": "00:47",
           "arrival": "08:47",
-          "fare": 697
+          "fare": 746
         },
         {
           "fromId": "441",
@@ -227204,7 +226214,7 @@
           "to": "Chengannur (50)",
           "departure": "03:07",
           "arrival": "05:52",
-          "fare": 270
+          "fare": 289
         },
         {
           "fromId": "441",
@@ -227213,7 +226223,7 @@
           "to": "Kottarakkara",
           "departure": "03:07",
           "arrival": "07:07",
-          "fare": 347
+          "fare": 371
         },
         {
           "fromId": "441",
@@ -227222,7 +226232,7 @@
           "to": "Kottayam (5)",
           "departure": "03:07",
           "arrival": "04:47",
-          "fare": 207
+          "fare": 221
         },
         {
           "fromId": "441",
@@ -227231,7 +226241,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "03:07",
           "arrival": "03:32",
-          "fare": 102
+          "fare": 109
         },
         {
           "fromId": "441",
@@ -227240,7 +226250,7 @@
           "to": "Trivandrum (1)",
           "departure": "03:07",
           "arrival": "08:47",
-          "fare": 473
+          "fare": 506
         },
         {
           "fromId": "506",
@@ -227258,7 +226268,7 @@
           "to": "Chengannur (50)",
           "departure": "01:57",
           "arrival": "05:52",
-          "fare": 375
+          "fare": 401
         },
         {
           "fromId": "506",
@@ -227267,7 +226277,7 @@
           "to": "Kottarakkara",
           "departure": "01:57",
           "arrival": "07:07",
-          "fare": 452
+          "fare": 484
         },
         {
           "fromId": "506",
@@ -227276,7 +226286,7 @@
           "to": "Kottayam (5)",
           "departure": "01:57",
           "arrival": "04:47",
-          "fare": 312
+          "fare": 334
         },
         {
           "fromId": "506",
@@ -227285,7 +226295,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "01:57",
           "arrival": "03:32",
-          "fare": 207
+          "fare": 221
         },
         {
           "fromId": "506",
@@ -227303,7 +226313,7 @@
           "to": "Trivandrum (1)",
           "departure": "01:57",
           "arrival": "08:47",
-          "fare": 578
+          "fare": 619
         }
       ]
     },
@@ -236249,7 +235259,7 @@
           "to": "Kalpetta (89)",
           "departure": "23:20",
           "arrival": "04:30",
-          "fare": 258
+          "fare": 301
         },
         {
           "fromId": "466",
@@ -236258,7 +235268,7 @@
           "to": "Perinthalmanna (82)",
           "departure": "23:20",
           "arrival": "01:55",
-          "fare": 131
+          "fare": 139
         },
         {
           "fromId": "466",
@@ -236267,7 +235277,7 @@
           "to": "Thrissur (8)",
           "departure": "23:20",
           "arrival": "00:00",
-          "fare": 52
+          "fare": 55
         },
         {
           "fromId": "439",
@@ -236276,7 +235286,7 @@
           "to": "Chalakudy (75)",
           "departure": "20:20",
           "arrival": "23:20",
-          "fare": 139
+          "fare": 147
         },
         {
           "fromId": "439",
@@ -236303,7 +235313,7 @@
           "to": "Perinthalmanna (82)",
           "departure": "20:20",
           "arrival": "01:55",
-          "fare": 235
+          "fare": 249
         },
         {
           "fromId": "439",
@@ -236312,7 +235322,7 @@
           "to": "Thrissur (8)",
           "departure": "20:20",
           "arrival": "00:00",
-          "fare": 163
+          "fare": 173
         },
         {
           "fromId": "440",
@@ -236321,7 +235331,7 @@
           "to": "Chalakudy (75)",
           "departure": "22:10",
           "arrival": "23:20",
-          "fare": 77
+          "fare": 82
         },
         {
           "fromId": "440",
@@ -236339,7 +235349,7 @@
           "to": "Perinthalmanna (82)",
           "departure": "22:10",
           "arrival": "01:55",
-          "fare": 179
+          "fare": 190
         },
         {
           "fromId": "440",
@@ -236348,7 +235358,7 @@
           "to": "Thrissur (8)",
           "departure": "22:10",
           "arrival": "00:00",
-          "fare": 107
+          "fare": 113
         },
         {
           "fromId": "457",
@@ -236357,7 +235367,7 @@
           "to": "Chalakudy (75)",
           "departure": "18:00",
           "arrival": "23:20",
-          "fare": 187
+          "fare": 198
         },
         {
           "fromId": "457",
@@ -236393,7 +235403,7 @@
           "to": "Perinthalmanna (82)",
           "departure": "18:00",
           "arrival": "01:55",
-          "fare": 283
+          "fare": 300
         },
         {
           "fromId": "457",
@@ -236402,7 +235412,7 @@
           "to": "Thrissur (8)",
           "departure": "18:00",
           "arrival": "00:00",
-          "fare": 219
+          "fare": 232
         },
         {
           "fromId": "9344",
@@ -242150,7 +241160,7 @@
           "to": "Kalpetta (89)",
           "departure": "19:15",
           "arrival": "01:30",
-          "fare": 244
+          "fare": 259
         },
         {
           "fromId": "466",
@@ -242159,7 +241169,7 @@
           "to": "Kozhikode (11)",
           "departure": "19:15",
           "arrival": "23:30",
-          "fare": 176
+          "fare": 187
         },
         {
           "fromId": "466",
@@ -242168,7 +241178,7 @@
           "to": "Kozhikode University",
           "departure": "19:15",
           "arrival": "22:45",
-          "fare": 154
+          "fare": 163
         },
         {
           "fromId": "466",
@@ -242177,7 +241187,7 @@
           "to": "Thrissur (8)",
           "departure": "19:15",
           "arrival": "19:50",
-          "fare": 49
+          "fare": 52
         },
         {
           "fromId": "10072",
@@ -242195,7 +241205,7 @@
           "to": "Kalpetta (89)",
           "departure": "22:45",
           "arrival": "01:30",
-          "fare": 116
+          "fare": 123
         },
         {
           "fromId": "10080",
@@ -242204,7 +241214,7 @@
           "to": "Kozhikode (11)",
           "departure": "22:45",
           "arrival": "23:30",
-          "fare": 42
+          "fare": 44
         },
         {
           "fromId": "505",
@@ -242213,7 +241223,7 @@
           "to": "Chalakudy (75)",
           "departure": "15:30",
           "arrival": "19:15",
-          "fare": 161
+          "fare": 171
         },
         {
           "fromId": "505",
@@ -242222,7 +241232,7 @@
           "to": "Kalpetta (89)",
           "departure": "15:30",
           "arrival": "01:30",
-          "fare": 371
+          "fare": 395
         },
         {
           "fromId": "505",
@@ -242231,7 +241241,7 @@
           "to": "Kozhikode (11)",
           "departure": "15:30",
           "arrival": "23:30",
-          "fare": 289
+          "fare": 307
         },
         {
           "fromId": "505",
@@ -242240,7 +241250,7 @@
           "to": "Perumbavoor (69)",
           "departure": "15:30",
           "arrival": "18:15",
-          "fare": 131
+          "fare": 139
         },
         {
           "fromId": "505",
@@ -242249,7 +241259,7 @@
           "to": "Thrissur (8)",
           "departure": "15:30",
           "arrival": "19:50",
-          "fare": 184
+          "fare": 195
         },
         {
           "fromId": "441",
@@ -242258,7 +241268,7 @@
           "to": "Chalakudy (75)",
           "departure": "18:15",
           "arrival": "19:15",
-          "fare": 49
+          "fare": 52
         },
         {
           "fromId": "441",
@@ -242267,7 +241277,7 @@
           "to": "Kalpetta (89)",
           "departure": "18:15",
           "arrival": "01:30",
-          "fare": 274
+          "fare": 291
         },
         {
           "fromId": "441",
@@ -242276,7 +241286,7 @@
           "to": "Kozhikode (11)",
           "departure": "18:15",
           "arrival": "23:30",
-          "fare": 206
+          "fare": 219
         },
         {
           "fromId": "441",
@@ -242285,7 +241295,7 @@
           "to": "Kozhikode University",
           "departure": "18:15",
           "arrival": "22:45",
-          "fare": 184
+          "fare": 195
         },
         {
           "fromId": "441",
@@ -242294,7 +241304,7 @@
           "to": "Thrissur (8)",
           "departure": "18:15",
           "arrival": "19:50",
-          "fare": 86
+          "fare": 91
         },
         {
           "fromId": "506",
@@ -242303,7 +241313,7 @@
           "to": "Kalpetta (89)",
           "departure": "19:50",
           "arrival": "01:30",
-          "fare": 221
+          "fare": 235
         },
         {
           "fromId": "506",
@@ -242312,7 +241322,7 @@
           "to": "Kozhikode (11)",
           "departure": "19:50",
           "arrival": "23:30",
-          "fare": 154
+          "fare": 163
         },
         {
           "fromId": "506",
@@ -242321,7 +241331,7 @@
           "to": "Kozhikode University",
           "departure": "19:50",
           "arrival": "22:45",
-          "fare": 131
+          "fare": 139
         }
       ]
     },
@@ -242633,7 +241643,7 @@
           "to": "Chalakudy (75)",
           "departure": "14:01",
           "arrival": "19:31",
-          "fare": 291
+          "fare": 309
         },
         {
           "fromId": "433",
@@ -242642,7 +241652,7 @@
           "to": "Kalpetta (89)",
           "departure": "14:01",
           "arrival": "02:11",
-          "fare": 579
+          "fare": 615
         },
         {
           "fromId": "433",
@@ -242651,7 +241661,7 @@
           "to": "Kozhikode (11)",
           "departure": "14:01",
           "arrival": "00:26",
-          "fare": 491
+          "fare": 521
         },
         {
           "fromId": "433",
@@ -242660,7 +241670,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "14:01",
           "arrival": "18:06",
-          "fare": 235
+          "fare": 249
         },
         {
           "fromId": "433",
@@ -242669,7 +241679,7 @@
           "to": "Pala (55)",
           "departure": "14:01",
           "arrival": "16:46",
-          "fare": 161
+          "fare": 171
         },
         {
           "fromId": "433",
@@ -242678,7 +241688,7 @@
           "to": "Pathanamthitta (3)",
           "departure": "14:01",
           "arrival": "15:06",
-          "fare": 86
+          "fare": 91
         },
         {
           "fromId": "433",
@@ -242687,7 +241697,7 @@
           "to": "Perumbavoor (69)",
           "departure": "14:01",
           "arrival": "18:41",
-          "fare": 259
+          "fare": 275
         },
         {
           "fromId": "433",
@@ -242696,7 +241706,7 @@
           "to": "Thodupuzha (64)",
           "departure": "14:01",
           "arrival": "17:31",
-          "fare": 199
+          "fare": 211
         },
         {
           "fromId": "433",
@@ -242705,7 +241715,7 @@
           "to": "Thrissur (8)",
           "departure": "14:01",
           "arrival": "20:16",
-          "fare": 331
+          "fare": 351
         },
         {
           "fromId": "440",
@@ -242714,7 +241724,7 @@
           "to": "Chalakudy (75)",
           "departure": "18:06",
           "arrival": "19:31",
-          "fare": 99
+          "fare": 105
         },
         {
           "fromId": "440",
@@ -242723,7 +241733,7 @@
           "to": "Kalpetta (89)",
           "departure": "18:06",
           "arrival": "02:11",
-          "fare": 387
+          "fare": 411
         },
         {
           "fromId": "440",
@@ -242732,7 +241742,7 @@
           "to": "Kozhikode (11)",
           "departure": "18:06",
           "arrival": "00:26",
-          "fare": 291
+          "fare": 309
         },
         {
           "fromId": "440",
@@ -242741,7 +241751,7 @@
           "to": "Perumbavoor (69)",
           "departure": "18:06",
           "arrival": "18:41",
-          "fare": 52
+          "fare": 55
         },
         {
           "fromId": "440",
@@ -242750,7 +241760,7 @@
           "to": "Thrissur (8)",
           "departure": "18:06",
           "arrival": "20:16",
-          "fare": 131
+          "fare": 139
         },
         {
           "fromId": "452",
@@ -242759,7 +241769,7 @@
           "to": "Chalakudy (75)",
           "departure": "16:46",
           "arrival": "19:31",
-          "fare": 155
+          "fare": 164
         },
         {
           "fromId": "452",
@@ -242768,7 +241778,7 @@
           "to": "Kalpetta (89)",
           "departure": "16:46",
           "arrival": "02:11",
-          "fare": 443
+          "fare": 470
         },
         {
           "fromId": "452",
@@ -242777,7 +241787,7 @@
           "to": "Kozhikode (11)",
           "departure": "16:46",
           "arrival": "00:26",
-          "fare": 355
+          "fare": 377
         },
         {
           "fromId": "452",
@@ -242786,7 +241796,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "16:46",
           "arrival": "18:06",
-          "fare": 99
+          "fare": 105
         },
         {
           "fromId": "452",
@@ -242795,7 +241805,7 @@
           "to": "Perumbavoor (69)",
           "departure": "16:46",
           "arrival": "18:41",
-          "fare": 123
+          "fare": 130
         },
         {
           "fromId": "452",
@@ -242804,7 +241814,7 @@
           "to": "Thodupuzha (64)",
           "departure": "16:46",
           "arrival": "17:31",
-          "fare": 65
+          "fare": 69
         },
         {
           "fromId": "452",
@@ -242813,7 +241823,7 @@
           "to": "Thrissur (8)",
           "departure": "16:46",
           "arrival": "20:16",
-          "fare": 195
+          "fare": 207
         },
         {
           "fromId": "457",
@@ -242822,7 +241832,7 @@
           "to": "Chalakudy (75)",
           "departure": "15:06",
           "arrival": "19:31",
-          "fare": 243
+          "fare": 258
         },
         {
           "fromId": "457",
@@ -242831,7 +241841,7 @@
           "to": "Kalpetta (89)",
           "departure": "15:06",
           "arrival": "02:11",
-          "fare": 531
+          "fare": 564
         },
         {
           "fromId": "457",
@@ -242840,7 +241850,7 @@
           "to": "Kozhikode (11)",
           "departure": "15:06",
           "arrival": "00:26",
-          "fare": 435
+          "fare": 462
         },
         {
           "fromId": "457",
@@ -242849,7 +241859,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "15:06",
           "arrival": "18:06",
-          "fare": 179
+          "fare": 190
         },
         {
           "fromId": "457",
@@ -242858,7 +241868,7 @@
           "to": "Pala (55)",
           "departure": "15:06",
           "arrival": "16:46",
-          "fare": 116
+          "fare": 123
         },
         {
           "fromId": "457",
@@ -242867,7 +241877,7 @@
           "to": "Perumbavoor (69)",
           "departure": "15:06",
           "arrival": "18:41",
-          "fare": 203
+          "fare": 215
         },
         {
           "fromId": "457",
@@ -242876,7 +241886,7 @@
           "to": "Thodupuzha (64)",
           "departure": "15:06",
           "arrival": "17:31",
-          "fare": 146
+          "fare": 155
         },
         {
           "fromId": "457",
@@ -242885,7 +241895,7 @@
           "to": "Thrissur (8)",
           "departure": "15:06",
           "arrival": "20:16",
-          "fare": 275
+          "fare": 292
         },
         {
           "fromId": "441",
@@ -242894,7 +241904,7 @@
           "to": "Chalakudy (75)",
           "departure": "18:41",
           "arrival": "19:31",
-          "fare": 69
+          "fare": 73
         },
         {
           "fromId": "441",
@@ -242903,7 +241913,7 @@
           "to": "Kalpetta (89)",
           "departure": "18:41",
           "arrival": "02:11",
-          "fare": 363
+          "fare": 385
         },
         {
           "fromId": "441",
@@ -242912,7 +241922,7 @@
           "to": "Kozhikode (11)",
           "departure": "18:41",
           "arrival": "00:26",
-          "fare": 267
+          "fare": 283
         },
         {
           "fromId": "441",
@@ -242921,7 +241931,7 @@
           "to": "Thrissur (8)",
           "departure": "18:41",
           "arrival": "20:16",
-          "fare": 107
+          "fare": 113
         },
         {
           "fromId": "453",
@@ -242930,7 +241940,7 @@
           "to": "Chalakudy (75)",
           "departure": "17:31",
           "arrival": "19:31",
-          "fare": 123
+          "fare": 130
         },
         {
           "fromId": "453",
@@ -242939,7 +241949,7 @@
           "to": "Kalpetta (89)",
           "departure": "17:31",
           "arrival": "02:11",
-          "fare": 411
+          "fare": 436
         },
         {
           "fromId": "453",
@@ -242948,7 +241958,7 @@
           "to": "Kozhikode (11)",
           "departure": "17:31",
           "arrival": "00:26",
-          "fare": 315
+          "fare": 334
         },
         {
           "fromId": "453",
@@ -242957,7 +241967,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "17:31",
           "arrival": "18:06",
-          "fare": 52
+          "fare": 55
         },
         {
           "fromId": "453",
@@ -242966,7 +241976,7 @@
           "to": "Perumbavoor (69)",
           "departure": "17:31",
           "arrival": "18:41",
-          "fare": 77
+          "fare": 82
         },
         {
           "fromId": "453",
@@ -242975,7 +241985,7 @@
           "to": "Thrissur (8)",
           "departure": "17:31",
           "arrival": "20:16",
-          "fare": 155
+          "fare": 164
         },
         {
           "fromId": "506",
@@ -242984,7 +241994,7 @@
           "to": "Kalpetta (89)",
           "departure": "20:16",
           "arrival": "02:11",
-          "fare": 291
+          "fare": 309
         },
         {
           "fromId": "506",
@@ -242993,7 +242003,7 @@
           "to": "Kozhikode (11)",
           "departure": "20:16",
           "arrival": "00:26",
-          "fare": 195
+          "fare": 207
         }
       ]
     },
@@ -247256,7 +246266,7 @@
           "to": "Kozhikode (11)",
           "departure": "18:37",
           "arrival": "02:07",
-          "fare": 501
+          "fare": 500
         },
         {
           "fromId": "436",
@@ -247472,7 +246482,7 @@
           "to": "Payyanur",
           "departure": "21:32",
           "arrival": "04:47",
-          "fare": 561
+          "fare": 560
         },
         {
           "fromId": "440",
@@ -247919,7 +246929,7 @@
           "to": "Kottarakkara",
           "departure": "03:31",
           "arrival": "08:01",
-          "fare": 274
+          "fare": 361
         },
         {
           "fromId": "466",
@@ -247928,7 +246938,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "03:31",
           "arrival": "04:36",
-          "fare": 94
+          "fare": 121
         },
         {
           "fromId": "466",
@@ -247937,7 +246947,7 @@
           "to": "Pala (55)",
           "departure": "03:31",
           "arrival": "05:36",
-          "fare": 146
+          "fare": 191
         },
         {
           "fromId": "466",
@@ -247946,7 +246956,7 @@
           "to": "Pathanamthitta (3)",
           "departure": "03:31",
           "arrival": "07:01",
-          "fare": 229
+          "fare": 301
         },
         {
           "fromId": "466",
@@ -247955,7 +246965,7 @@
           "to": "Perumbavoor (69)",
           "departure": "03:31",
           "arrival": "04:06",
-          "fare": 65
+          "fare": 85
         },
         {
           "fromId": "466",
@@ -247964,7 +246974,7 @@
           "to": "Thodupuzha (64)",
           "departure": "03:31",
           "arrival": "04:51",
-          "fare": 116
+          "fare": 151
         },
         {
           "fromId": "10072",
@@ -247973,7 +246983,7 @@
           "to": "Chalakudy (75)",
           "departure": "00:21",
           "arrival": "03:31",
-          "fare": 221
+          "fare": 291
         },
         {
           "fromId": "10072",
@@ -247982,7 +246992,7 @@
           "to": "Kottarakkara",
           "departure": "00:21",
           "arrival": "08:01",
-          "fare": 461
+          "fare": 611
         },
         {
           "fromId": "10072",
@@ -247991,7 +247001,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "00:21",
           "arrival": "04:36",
-          "fare": 274
+          "fare": 361
         },
         {
           "fromId": "10072",
@@ -248000,7 +247010,7 @@
           "to": "Pala (55)",
           "departure": "00:21",
           "arrival": "05:36",
-          "fare": 334
+          "fare": 441
         },
         {
           "fromId": "10072",
@@ -248009,7 +247019,7 @@
           "to": "Pathanamthitta (3)",
           "departure": "00:21",
           "arrival": "07:01",
-          "fare": 409
+          "fare": 541
         },
         {
           "fromId": "10072",
@@ -248018,7 +247028,7 @@
           "to": "Perumbavoor (69)",
           "departure": "00:21",
           "arrival": "04:06",
-          "fare": 251
+          "fare": 331
         },
         {
           "fromId": "10072",
@@ -248027,7 +247037,7 @@
           "to": "Thodupuzha (64)",
           "departure": "00:21",
           "arrival": "04:51",
-          "fare": 296
+          "fare": 391
         },
         {
           "fromId": "10072",
@@ -248036,7 +247046,7 @@
           "to": "Thrissur (8)",
           "departure": "00:21",
           "arrival": "03:01",
-          "fare": 184
+          "fare": 241
         },
         {
           "fromId": "440",
@@ -248045,7 +247055,7 @@
           "to": "Kottarakkara",
           "departure": "04:36",
           "arrival": "08:01",
-          "fare": 221
+          "fare": 291
         },
         {
           "fromId": "440",
@@ -248054,7 +247064,7 @@
           "to": "Pala (55)",
           "departure": "04:36",
           "arrival": "05:36",
-          "fare": 94
+          "fare": 121
         },
         {
           "fromId": "440",
@@ -248063,7 +247073,7 @@
           "to": "Pathanamthitta (3)",
           "departure": "04:36",
           "arrival": "07:01",
-          "fare": 169
+          "fare": 221
         },
         {
           "fromId": "440",
@@ -248072,7 +247082,7 @@
           "to": "Thodupuzha (64)",
           "departure": "04:36",
           "arrival": "04:51",
-          "fare": 49
+          "fare": 64
         },
         {
           "fromId": "452",
@@ -248081,7 +247091,7 @@
           "to": "Kottarakkara",
           "departure": "05:36",
           "arrival": "08:01",
-          "fare": 151
+          "fare": 211
         },
         {
           "fromId": "452",
@@ -248090,7 +247100,7 @@
           "to": "Pathanamthitta (3)",
           "departure": "05:36",
           "arrival": "07:01",
-          "fare": 109
+          "fare": 151
         },
         {
           "fromId": "457",
@@ -248099,7 +247109,7 @@
           "to": "Kottarakkara",
           "departure": "07:01",
           "arrival": "08:01",
-          "fare": 81
+          "fare": 111
         },
         {
           "fromId": "441",
@@ -248108,7 +247118,7 @@
           "to": "Kottarakkara",
           "departure": "04:06",
           "arrival": "08:01",
-          "fare": 244
+          "fare": 321
         },
         {
           "fromId": "441",
@@ -248117,7 +247127,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "04:06",
           "arrival": "04:36",
-          "fare": 49
+          "fare": 64
         },
         {
           "fromId": "441",
@@ -248126,7 +247136,7 @@
           "to": "Pala (55)",
           "departure": "04:06",
           "arrival": "05:36",
-          "fare": 116
+          "fare": 151
         },
         {
           "fromId": "441",
@@ -248135,7 +247145,7 @@
           "to": "Pathanamthitta (3)",
           "departure": "04:06",
           "arrival": "07:01",
-          "fare": 191
+          "fare": 251
         },
         {
           "fromId": "441",
@@ -248144,7 +247154,7 @@
           "to": "Thodupuzha (64)",
           "departure": "04:06",
           "arrival": "04:51",
-          "fare": 73
+          "fare": 95
         },
         {
           "fromId": "453",
@@ -248153,7 +247163,7 @@
           "to": "Kottarakkara",
           "departure": "04:51",
           "arrival": "08:01",
-          "fare": 186
+          "fare": 261
         },
         {
           "fromId": "453",
@@ -248162,7 +247172,7 @@
           "to": "Pala (55)",
           "departure": "04:51",
           "arrival": "05:36",
-          "fare": 61
+          "fare": 85
         },
         {
           "fromId": "453",
@@ -248171,7 +247181,7 @@
           "to": "Pathanamthitta (3)",
           "departure": "04:51",
           "arrival": "07:01",
-          "fare": 137
+          "fare": 191
         },
         {
           "fromId": "506",
@@ -248180,7 +247190,7 @@
           "to": "Chalakudy (75)",
           "departure": "03:01",
           "arrival": "03:31",
-          "fare": 65
+          "fare": 85
         },
         {
           "fromId": "506",
@@ -248189,7 +247199,7 @@
           "to": "Kottarakkara",
           "departure": "03:01",
           "arrival": "08:01",
-          "fare": 311
+          "fare": 411
         },
         {
           "fromId": "506",
@@ -248198,7 +247208,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "03:01",
           "arrival": "04:36",
-          "fare": 124
+          "fare": 161
         },
         {
           "fromId": "506",
@@ -248207,7 +247217,7 @@
           "to": "Pala (55)",
           "departure": "03:01",
           "arrival": "05:36",
-          "fare": 184
+          "fare": 241
         },
         {
           "fromId": "506",
@@ -248216,7 +247226,7 @@
           "to": "Pathanamthitta (3)",
           "departure": "03:01",
           "arrival": "07:01",
-          "fare": 259
+          "fare": 341
         },
         {
           "fromId": "506",
@@ -248225,7 +247235,7 @@
           "to": "Perumbavoor (69)",
           "departure": "03:01",
           "arrival": "04:06",
-          "fare": 101
+          "fare": 131
         },
         {
           "fromId": "506",
@@ -248234,7 +247244,7 @@
           "to": "Thodupuzha (64)",
           "departure": "03:01",
           "arrival": "04:51",
-          "fare": 146
+          "fare": 191
         }
       ]
     },
@@ -256679,7 +255689,7 @@
           "to": "Thrissur (8)",
           "departure": "13:01",
           "arrival": "15:20",
-          "fare": 169
+          "fare": 168
         },
         {
           "fromId": "506",
@@ -256688,7 +255698,7 @@
           "to": "Kozhikode (11)",
           "departure": "15:20",
           "arrival": "18:50",
-          "fare": 261
+          "fare": 260
         }
       ]
     },
@@ -258089,7 +257099,7 @@
           "to": "Munnar (63)",
           "departure": "03:25",
           "arrival": "06:55",
-          "fare": 161
+          "fare": 211
         },
         {
           "fromId": "466",
@@ -258098,7 +257108,7 @@
           "to": "Perumbavoor (69)",
           "departure": "03:25",
           "arrival": "04:05",
-          "fare": 49
+          "fare": 64
         },
         {
           "fromId": "2089",
@@ -258161,7 +257171,7 @@
           "to": "Chalakudy (75)",
           "departure": "00:10",
           "arrival": "03:25",
-          "fare": 176
+          "fare": 231
         },
         {
           "fromId": "10072",
@@ -258170,7 +257180,7 @@
           "to": "Kozhikode University",
           "departure": "00:10",
           "arrival": "00:40",
-          "fare": 42
+          "fare": 54
         },
         {
           "fromId": "10072",
@@ -258179,7 +257189,7 @@
           "to": "Munnar (63)",
           "departure": "00:10",
           "arrival": "06:55",
-          "fare": 304
+          "fare": 401
         },
         {
           "fromId": "10072",
@@ -258188,7 +257198,7 @@
           "to": "Perumbavoor (69)",
           "departure": "00:10",
           "arrival": "04:05",
-          "fare": 206
+          "fare": 271
         },
         {
           "fromId": "10072",
@@ -258197,7 +257207,7 @@
           "to": "Thrissur (8)",
           "departure": "00:10",
           "arrival": "02:50",
-          "fare": 154
+          "fare": 201
         },
         {
           "fromId": "10080",
@@ -258206,7 +257216,7 @@
           "to": "Chalakudy (75)",
           "departure": "00:40",
           "arrival": "03:25",
-          "fare": 154
+          "fare": 201
         },
         {
           "fromId": "10080",
@@ -258215,7 +257225,7 @@
           "to": "Munnar (63)",
           "departure": "00:40",
           "arrival": "06:55",
-          "fare": 289
+          "fare": 381
         },
         {
           "fromId": "10080",
@@ -258224,7 +257234,7 @@
           "to": "Perumbavoor (69)",
           "departure": "00:40",
           "arrival": "04:05",
-          "fare": 184
+          "fare": 241
         },
         {
           "fromId": "10080",
@@ -258233,7 +257243,7 @@
           "to": "Thrissur (8)",
           "departure": "00:40",
           "arrival": "02:50",
-          "fare": 131
+          "fare": 171
         },
         {
           "fromId": "441",
@@ -258242,7 +257252,7 @@
           "to": "Munnar (63)",
           "departure": "04:05",
           "arrival": "06:55",
-          "fare": 131
+          "fare": 171
         },
         {
           "fromId": "506",
@@ -258251,7 +257261,7 @@
           "to": "Chalakudy (75)",
           "departure": "02:50",
           "arrival": "03:25",
-          "fare": 49
+          "fare": 64
         },
         {
           "fromId": "506",
@@ -258260,7 +257270,7 @@
           "to": "Munnar (63)",
           "departure": "02:50",
           "arrival": "06:55",
-          "fare": 184
+          "fare": 241
         },
         {
           "fromId": "506",
@@ -258269,7 +257279,7 @@
           "to": "Perumbavoor (69)",
           "departure": "02:50",
           "arrival": "04:05",
-          "fare": 86
+          "fare": 111
         }
       ]
     },
@@ -261008,7 +260018,7 @@
           "to": "Pala (55)",
           "departure": "06:01",
           "arrival": "07:01",
-          "fare": 88
+          "fare": 94
         },
         {
           "fromId": "440",
@@ -261017,7 +260027,7 @@
           "to": "Thodupuzha (64)",
           "departure": "06:01",
           "arrival": "06:26",
-          "fare": 46
+          "fare": 49
         },
         {
           "fromId": "2546",
@@ -274178,7 +273188,7 @@
           "to": "Ernakulam (7)",
           "departure": "12:50",
           "arrival": "15:30",
-          "fare": 161
+          "fare": 160
         },
         {
           "fromId": "1323",
@@ -275228,7 +274238,7 @@
       "arrangement": "3X2",
       "hasAC": false,
       "days": "SMTWTFS",
-      "status": "ACTIVE",
+      "status": "CANCELLED",
       "segments": [
         {
           "fromId": "1323",
@@ -275918,123 +274928,6 @@
           "fare": 133
         },
         {
-          "fromId": "491",
-          "from": "Guruvayoor (78)",
-          "toId": "1323",
-          "to": "Changanassery (52)",
-          "departure": "22:15",
-          "arrival": "02:50",
-          "fare": 212
-        },
-        {
-          "fromId": "491",
-          "from": "Guruvayoor (78)",
-          "toId": "449",
-          "to": "Ernakulam (7)",
-          "departure": "22:15",
-          "arrival": "00:30",
-          "fare": 103
-        },
-        {
-          "fromId": "491",
-          "from": "Guruvayoor (78)",
-          "toId": "439",
-          "to": "Kottayam (5)",
-          "departure": "22:15",
-          "arrival": "02:25",
-          "fare": 193
-        },
-        {
-          "fromId": "491",
-          "from": "Guruvayoor (78)",
-          "toId": "457",
-          "to": "Pathanamthitta (3)",
-          "departure": "22:15",
-          "arrival": "03:50",
-          "fare": 252
-        },
-        {
-          "fromId": "491",
-          "from": "Guruvayoor (78)",
-          "toId": "437",
-          "to": "Thiruvalla (51)",
-          "departure": "22:15",
-          "arrival": "03:05",
-          "fare": 220
-        },
-        {
-          "fromId": "475",
-          "from": "Kannur (13)",
-          "toId": "1323",
-          "to": "Changanassery (52)",
-          "departure": "16:00",
-          "arrival": "02:50",
-          "fare": 441
-        },
-        {
-          "fromId": "475",
-          "from": "Kannur (13)",
-          "toId": "449",
-          "to": "Ernakulam (7)",
-          "departure": "16:00",
-          "arrival": "00:30",
-          "fare": 339
-        },
-        {
-          "fromId": "475",
-          "from": "Kannur (13)",
-          "toId": "491",
-          "to": "Guruvayoor (78)",
-          "departure": "16:00",
-          "arrival": "22:15",
-          "fare": 252
-        },
-        {
-          "fromId": "475",
-          "from": "Kannur (13)",
-          "toId": "439",
-          "to": "Kottayam (5)",
-          "departure": "16:00",
-          "arrival": "02:25",
-          "fare": 422
-        },
-        {
-          "fromId": "475",
-          "from": "Kannur (13)",
-          "toId": "10072",
-          "to": "Kozhikode (11)",
-          "departure": "16:00",
-          "arrival": "18:45",
-          "fare": 123
-        },
-        {
-          "fromId": "475",
-          "from": "Kannur (13)",
-          "toId": "457",
-          "to": "Pathanamthitta (3)",
-          "departure": "16:00",
-          "arrival": "03:50",
-          "fare": 482
-        },
-        {
-          "fromId": "475",
-          "from": "Kannur (13)",
-          "toId": "478",
-          "to": "Thalassery (91)",
-          "departure": "16:00",
-          "arrival": "16:30",
-          "fare": 39
-        },
-        {
-          "fromId": "475",
-          "from": "Kannur (13)",
-          "toId": "437",
-          "to": "Thiruvalla (51)",
-          "departure": "16:00",
-          "arrival": "03:05",
-          "fare": 449
-        },
-        {
           "fromId": "439",
           "from": "Kottayam (5)",
           "toId": "1323",
@@ -276060,123 +274953,6 @@
           "departure": "02:25",
           "arrival": "03:05",
           "fare": 42
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "1323",
-          "to": "Changanassery (52)",
-          "departure": "18:45",
-          "arrival": "02:50",
-          "fare": 341
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "449",
-          "to": "Ernakulam (7)",
-          "departure": "18:45",
-          "arrival": "00:30",
-          "fare": 239
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "491",
-          "to": "Guruvayoor (78)",
-          "departure": "18:45",
-          "arrival": "22:15",
-          "fare": 152
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "439",
-          "to": "Kottayam (5)",
-          "departure": "18:45",
-          "arrival": "02:25",
-          "fare": 322
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "457",
-          "to": "Pathanamthitta (3)",
-          "departure": "18:45",
-          "arrival": "03:50",
-          "fare": 382
-        },
-        {
-          "fromId": "10072",
-          "from": "Kozhikode (11)",
-          "toId": "437",
-          "to": "Thiruvalla (51)",
-          "departure": "18:45",
-          "arrival": "03:05",
-          "fare": 349
-        },
-        {
-          "fromId": "478",
-          "from": "Thalassery (91)",
-          "toId": "1323",
-          "to": "Changanassery (52)",
-          "departure": "16:30",
-          "arrival": "02:50",
-          "fare": 417
-        },
-        {
-          "fromId": "478",
-          "from": "Thalassery (91)",
-          "toId": "449",
-          "to": "Ernakulam (7)",
-          "departure": "16:30",
-          "arrival": "00:30",
-          "fare": 314
-        },
-        {
-          "fromId": "478",
-          "from": "Thalassery (91)",
-          "toId": "491",
-          "to": "Guruvayoor (78)",
-          "departure": "16:30",
-          "arrival": "22:15",
-          "fare": 228
-        },
-        {
-          "fromId": "478",
-          "from": "Thalassery (91)",
-          "toId": "439",
-          "to": "Kottayam (5)",
-          "departure": "16:30",
-          "arrival": "02:25",
-          "fare": 398
-        },
-        {
-          "fromId": "478",
-          "from": "Thalassery (91)",
-          "toId": "10072",
-          "to": "Kozhikode (11)",
-          "departure": "16:30",
-          "arrival": "18:45",
-          "fare": 92
-        },
-        {
-          "fromId": "478",
-          "from": "Thalassery (91)",
-          "toId": "457",
-          "to": "Pathanamthitta (3)",
-          "departure": "16:30",
-          "arrival": "03:50",
-          "fare": 457
-        },
-        {
-          "fromId": "478",
-          "from": "Thalassery (91)",
-          "toId": "437",
-          "to": "Thiruvalla (51)",
-          "departure": "16:30",
-          "arrival": "03:05",
-          "fare": 425
         },
         {
           "fromId": "437",
@@ -277538,7 +276314,7 @@
           "to": "Alappuzha (4)",
           "departure": "08:00",
           "arrival": "12:10",
-          "fare": 151
+          "fare": 161
         },
         {
           "fromId": "491",
@@ -277547,7 +276323,7 @@
           "to": "Cherthala (49)",
           "departure": "08:00",
           "arrival": "11:35",
-          "fare": 137
+          "fare": 146
         },
         {
           "fromId": "491",
@@ -277556,7 +276332,7 @@
           "to": "Ernakulam (7)",
           "departure": "08:00",
           "arrival": "10:30",
-          "fare": 102
+          "fare": 109
         },
         {
           "fromId": "1174",
@@ -279347,7 +278123,7 @@
           "to": "Pala (55)",
           "departure": "09:30",
           "arrival": "11:30",
-          "fare": 141
+          "fare": 140
         },
         {
           "fromId": "457",
@@ -279365,7 +278141,7 @@
           "to": "Erattupetta (54)",
           "departure": "06:45",
           "arrival": "11:15",
-          "fare": 301
+          "fare": 300
         },
         {
           "fromId": "443",
@@ -279527,7 +278303,7 @@
           "to": "Trivandrum (1)",
           "departure": "15:55",
           "arrival": "20:45",
-          "fare": 321
+          "fare": 320
         },
         {
           "fromId": "457",
@@ -279656,7 +278432,7 @@
           "to": "Erattupetta (54)",
           "departure": "14:10",
           "arrival": "18:40",
-          "fare": 341
+          "fare": 340
         },
         {
           "fromId": "462",
@@ -279683,7 +278459,7 @@
           "to": "Pathanamthitta (3)",
           "departure": "14:10",
           "arrival": "20:25",
-          "fare": 441
+          "fare": 440
         },
         {
           "fromId": "462",
@@ -279692,7 +278468,7 @@
           "to": "Thodupuzha (64)",
           "departure": "14:10",
           "arrival": "17:35",
-          "fare": 281
+          "fare": 280
         },
         {
           "fromId": "453",
@@ -283172,7 +281948,7 @@
           "to": "Chalakudy (75)",
           "departure": "19:10",
           "arrival": "00:45",
-          "fare": 244
+          "fare": 259
         },
         {
           "fromId": "2089",
@@ -283181,7 +281957,7 @@
           "to": "Chengannur (50)",
           "departure": "19:10",
           "arrival": "03:30",
-          "fare": 371
+          "fare": 395
         },
         {
           "fromId": "2089",
@@ -283190,7 +281966,7 @@
           "to": "Kottarakkara",
           "departure": "19:10",
           "arrival": "04:25",
-          "fare": 416
+          "fare": 443
         },
         {
           "fromId": "2089",
@@ -283199,7 +281975,7 @@
           "to": "Kottayam (5)",
           "departure": "19:10",
           "arrival": "02:50",
-          "fare": 341
+          "fare": 363
         },
         {
           "fromId": "2089",
@@ -283208,7 +281984,7 @@
           "to": "Kozhikode (11)",
           "departure": "19:10",
           "arrival": "20:45",
-          "fare": 101
+          "fare": 107
         },
         {
           "fromId": "2089",
@@ -283217,7 +281993,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "19:10",
           "arrival": "01:45",
-          "fare": 289
+          "fare": 307
         },
         {
           "fromId": "2089",
@@ -283226,7 +282002,7 @@
           "to": "Perumbavoor (69)",
           "departure": "19:10",
           "arrival": "01:20",
-          "fare": 274
+          "fare": 291
         },
         {
           "fromId": "2089",
@@ -283235,7 +282011,7 @@
           "to": "Thrissur (8)",
           "departure": "19:10",
           "arrival": "00:15",
-          "fare": 221
+          "fare": 235
         },
         {
           "fromId": "2089",
@@ -283244,7 +282020,7 @@
           "to": "Trivandrum (1)",
           "departure": "19:10",
           "arrival": "05:50",
-          "fare": 476
+          "fare": 507
         },
         {
           "fromId": "10072",
@@ -283418,7 +282194,7 @@
           "to": "Ernakulam (7)",
           "departure": "04:40",
           "arrival": "06:40",
-          "fare": 101
+          "fare": 131
         }
       ]
     },
@@ -285473,7 +284249,7 @@
           "to": "Kottayam (5)",
           "departure": "19:30",
           "arrival": "04:40",
-          "fare": 424
+          "fare": 451
         },
         {
           "fromId": "1174",
@@ -285491,7 +284267,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "19:30",
           "arrival": "03:35",
-          "fare": 379
+          "fare": 403
         },
         {
           "fromId": "1174",
@@ -285500,7 +284276,7 @@
           "to": "Pathanamthitta (3)",
           "departure": "19:30",
           "arrival": "05:45",
-          "fare": 476
+          "fare": 507
         },
         {
           "fromId": "1174",
@@ -285518,7 +284294,7 @@
           "to": "Thiruvalla (51)",
           "departure": "19:30",
           "arrival": "05:05",
-          "fare": 446
+          "fare": 475
         },
         {
           "fromId": "1174",
@@ -285527,7 +284303,7 @@
           "to": "Thrissur (8)",
           "departure": "19:30",
           "arrival": "02:05",
-          "fare": 304
+          "fare": 323
         },
         {
           "fromId": "475",
@@ -285536,7 +284312,7 @@
           "to": "Kottayam (5)",
           "departure": "21:45",
           "arrival": "04:40",
-          "fare": 356
+          "fare": 379
         },
         {
           "fromId": "475",
@@ -285554,7 +284330,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "21:45",
           "arrival": "03:35",
-          "fare": 304
+          "fare": 323
         },
         {
           "fromId": "475",
@@ -285563,7 +284339,7 @@
           "to": "Pathanamthitta (3)",
           "departure": "21:45",
           "arrival": "05:45",
-          "fare": 409
+          "fare": 435
         },
         {
           "fromId": "475",
@@ -285572,7 +284348,7 @@
           "to": "Thiruvalla (51)",
           "departure": "21:45",
           "arrival": "05:05",
-          "fare": 379
+          "fare": 403
         },
         {
           "fromId": "475",
@@ -285581,7 +284357,7 @@
           "to": "Thrissur (8)",
           "departure": "21:45",
           "arrival": "02:05",
-          "fare": 236
+          "fare": 251
         },
         {
           "fromId": "10072",
@@ -285590,7 +284366,7 @@
           "to": "Kottayam (5)",
           "departure": "23:50",
           "arrival": "04:40",
-          "fare": 274
+          "fare": 291
         },
         {
           "fromId": "10072",
@@ -285599,7 +284375,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "23:50",
           "arrival": "03:35",
-          "fare": 221
+          "fare": 235
         },
         {
           "fromId": "10072",
@@ -285608,7 +284384,7 @@
           "to": "Pathanamthitta (3)",
           "departure": "23:50",
           "arrival": "05:45",
-          "fare": 326
+          "fare": 347
         },
         {
           "fromId": "10072",
@@ -285617,7 +284393,7 @@
           "to": "Thiruvalla (51)",
           "departure": "23:50",
           "arrival": "05:05",
-          "fare": 296
+          "fare": 315
         },
         {
           "fromId": "10072",
@@ -285626,7 +284402,7 @@
           "to": "Thrissur (8)",
           "departure": "23:50",
           "arrival": "02:05",
-          "fare": 154
+          "fare": 163
         },
         {
           "fromId": "477",
@@ -286676,7 +285452,7 @@
       "arrangement": "3X2",
       "hasAC": false,
       "days": "SMTWTFS",
-      "status": "ACTIVE",
+      "status": "CANCELLED",
       "segments": [
         {
           "fromId": "1174",
@@ -287999,7 +286775,7 @@
       "arrangement": "3X2",
       "hasAC": false,
       "days": "SMTWTFS",
-      "status": "ACTIVE",
+      "status": "CANCELLED",
       "segments": [
         {
           "fromId": "475",
@@ -292595,7 +291371,7 @@
       "arrangement": "3X2",
       "hasAC": false,
       "days": "SMTWTFS",
-      "status": "ACTIVE",
+      "status": "CANCELLED",
       "segments": [
         {
           "fromId": "433",
@@ -295121,7 +293897,7 @@
           "to": "Kalpetta (89)",
           "departure": "02:20",
           "arrival": "04:05",
-          "fare": 101
+          "fare": 131
         }
       ]
     },
@@ -299135,7 +297911,7 @@
       "arrangement": "3X2",
       "hasAC": false,
       "days": "SMTWTFS",
-      "status": "ACTIVE",
+      "status": "CANCELLED",
       "segments": [
         {
           "fromId": "1211",
@@ -299231,7 +298007,7 @@
           "to": "Chalakudy (75)",
           "departure": "23:30",
           "arrival": "03:00",
-          "fare": 199
+          "fare": 211
         },
         {
           "fromId": "2546",
@@ -299240,7 +298016,7 @@
           "to": "Kottayam (5)",
           "departure": "23:30",
           "arrival": "05:15",
-          "fare": 319
+          "fare": 339
         },
         {
           "fromId": "2546",
@@ -299249,7 +298025,7 @@
           "to": "Muvattupuzha (67)",
           "departure": "23:30",
           "arrival": "04:05",
-          "fare": 259
+          "fare": 275
         },
         {
           "fromId": "2546",
@@ -299258,7 +298034,7 @@
           "to": "Perinthalmanna (82)",
           "departure": "23:30",
           "arrival": "00:40",
-          "fare": 86
+          "fare": 91
         },
         {
           "fromId": "2546",
@@ -299267,7 +298043,7 @@
           "to": "Perumbavoor (69)",
           "departure": "23:30",
           "arrival": "03:40",
-          "fare": 236
+          "fare": 251
         },
         {
           "fromId": "2546",
@@ -299276,7 +298052,7 @@
           "to": "Thrissur (8)",
           "departure": "23:30",
           "arrival": "02:25",
-          "fare": 169
+          "fare": 179
         }
       ]
     },
@@ -299342,7 +298118,7 @@
           "to": "Guruvayoor (78)",
           "departure": "00:30",
           "arrival": "01:20",
-          "fare": 53
+          "fare": 74
         }
       ]
     },
@@ -302552,7 +301328,7 @@
       "arrangement": "2X2",
       "hasAC": true,
       "days": "SMTWTFS",
-      "status": "ACTIVE",
+      "status": "CANCELLED",
       "segments": [
         {
           "fromId": "506",
@@ -303282,6 +302058,513 @@
           "departure": "21:30",
           "arrival": "01:15",
           "fare": 340
+        }
+      ]
+    },
+    {
+      "tripCode": "0915TSRTVM",
+      "routeName": "Thrissur (8) - Trivandrum (1)",
+      "depot": "Mallappally Depot",
+      "serviceType": "SUPER FAST",
+      "arrangement": "3X2",
+      "hasAC": false,
+      "days": "SMTWTFS",
+      "status": "ACTIVE",
+      "segments": [
+        {
+          "fromId": "434",
+          "from": "Adoor (42)",
+          "toId": "433",
+          "to": "Kottarakkara",
+          "departure": "14:00",
+          "arrival": "14:40",
+          "fare": 36
+        },
+        {
+          "fromId": "434",
+          "from": "Adoor (42)",
+          "toId": "443",
+          "to": "Trivandrum (1)",
+          "departure": "14:00",
+          "arrival": "16:20",
+          "fare": 123
+        },
+        {
+          "fromId": "466",
+          "from": "Chalakudy (75)",
+          "toId": "434",
+          "to": "Adoor (42)",
+          "departure": "09:55",
+          "arrival": "14:00",
+          "fare": 204
+        },
+        {
+          "fromId": "466",
+          "from": "Chalakudy (75)",
+          "toId": "1323",
+          "to": "Changanassery (52)",
+          "departure": "09:55",
+          "arrival": "12:40",
+          "fare": 158
+        },
+        {
+          "fromId": "466",
+          "from": "Chalakudy (75)",
+          "toId": "436",
+          "to": "Chengannur (50)",
+          "departure": "09:55",
+          "arrival": "13:15",
+          "fare": 177
+        },
+        {
+          "fromId": "466",
+          "from": "Chalakudy (75)",
+          "toId": "433",
+          "to": "Kottarakkara",
+          "departure": "09:55",
+          "arrival": "14:40",
+          "fare": 225
+        },
+        {
+          "fromId": "466",
+          "from": "Chalakudy (75)",
+          "toId": "439",
+          "to": "Kottayam (5)",
+          "departure": "09:55",
+          "arrival": "12:20",
+          "fare": 139
+        },
+        {
+          "fromId": "466",
+          "from": "Chalakudy (75)",
+          "toId": "440",
+          "to": "Muvattupuzha (67)",
+          "departure": "09:55",
+          "arrival": "11:00",
+          "fare": 70
+        },
+        {
+          "fromId": "466",
+          "from": "Chalakudy (75)",
+          "toId": "441",
+          "to": "Perumbavoor (69)",
+          "departure": "09:55",
+          "arrival": "10:35",
+          "fare": 47
+        },
+        {
+          "fromId": "466",
+          "from": "Chalakudy (75)",
+          "toId": "437",
+          "to": "Thiruvalla (51)",
+          "departure": "09:55",
+          "arrival": "12:55",
+          "fare": 166
+        },
+        {
+          "fromId": "466",
+          "from": "Chalakudy (75)",
+          "toId": "443",
+          "to": "Trivandrum (1)",
+          "departure": "09:55",
+          "arrival": "16:20",
+          "fare": 303
+        },
+        {
+          "fromId": "1323",
+          "from": "Changanassery (52)",
+          "toId": "434",
+          "to": "Adoor (42)",
+          "departure": "12:40",
+          "arrival": "14:00",
+          "fare": 62
+        },
+        {
+          "fromId": "1323",
+          "from": "Changanassery (52)",
+          "toId": "436",
+          "to": "Chengannur (50)",
+          "departure": "12:40",
+          "arrival": "13:15",
+          "fare": 34
+        },
+        {
+          "fromId": "1323",
+          "from": "Changanassery (52)",
+          "toId": "433",
+          "to": "Kottarakkara",
+          "departure": "12:40",
+          "arrival": "14:40",
+          "fare": 84
+        },
+        {
+          "fromId": "1323",
+          "from": "Changanassery (52)",
+          "toId": "437",
+          "to": "Thiruvalla (51)",
+          "departure": "12:40",
+          "arrival": "12:55",
+          "fare": 23
+        },
+        {
+          "fromId": "1323",
+          "from": "Changanassery (52)",
+          "toId": "443",
+          "to": "Trivandrum (1)",
+          "departure": "12:40",
+          "arrival": "16:20",
+          "fare": 168
+        },
+        {
+          "fromId": "436",
+          "from": "Chengannur (50)",
+          "toId": "434",
+          "to": "Adoor (42)",
+          "departure": "13:15",
+          "arrival": "14:00",
+          "fare": 42
+        },
+        {
+          "fromId": "436",
+          "from": "Chengannur (50)",
+          "toId": "433",
+          "to": "Kottarakkara",
+          "departure": "13:15",
+          "arrival": "14:40",
+          "fare": 64
+        },
+        {
+          "fromId": "436",
+          "from": "Chengannur (50)",
+          "toId": "443",
+          "to": "Trivandrum (1)",
+          "departure": "13:15",
+          "arrival": "16:20",
+          "fare": 150
+        },
+        {
+          "fromId": "433",
+          "from": "Kottarakkara",
+          "toId": "443",
+          "to": "Trivandrum (1)",
+          "departure": "14:40",
+          "arrival": "16:20",
+          "fare": 95
+        },
+        {
+          "fromId": "439",
+          "from": "Kottayam (5)",
+          "toId": "434",
+          "to": "Adoor (42)",
+          "departure": "12:20",
+          "arrival": "14:00",
+          "fare": 81
+        },
+        {
+          "fromId": "439",
+          "from": "Kottayam (5)",
+          "toId": "1323",
+          "to": "Changanassery (52)",
+          "departure": "12:20",
+          "arrival": "12:40",
+          "fare": 34
+        },
+        {
+          "fromId": "439",
+          "from": "Kottayam (5)",
+          "toId": "436",
+          "to": "Chengannur (50)",
+          "departure": "12:20",
+          "arrival": "13:15",
+          "fare": 52
+        },
+        {
+          "fromId": "439",
+          "from": "Kottayam (5)",
+          "toId": "433",
+          "to": "Kottarakkara",
+          "departure": "12:20",
+          "arrival": "14:40",
+          "fare": 103
+        },
+        {
+          "fromId": "439",
+          "from": "Kottayam (5)",
+          "toId": "437",
+          "to": "Thiruvalla (51)",
+          "departure": "12:20",
+          "arrival": "12:55",
+          "fare": 42
+        },
+        {
+          "fromId": "439",
+          "from": "Kottayam (5)",
+          "toId": "443",
+          "to": "Trivandrum (1)",
+          "departure": "12:20",
+          "arrival": "16:20",
+          "fare": 187
+        },
+        {
+          "fromId": "440",
+          "from": "Muvattupuzha (67)",
+          "toId": "434",
+          "to": "Adoor (42)",
+          "departure": "11:00",
+          "arrival": "14:00",
+          "fare": 150
+        },
+        {
+          "fromId": "440",
+          "from": "Muvattupuzha (67)",
+          "toId": "1323",
+          "to": "Changanassery (52)",
+          "departure": "11:00",
+          "arrival": "12:40",
+          "fare": 98
+        },
+        {
+          "fromId": "440",
+          "from": "Muvattupuzha (67)",
+          "toId": "436",
+          "to": "Chengannur (50)",
+          "departure": "11:00",
+          "arrival": "13:15",
+          "fare": 123
+        },
+        {
+          "fromId": "440",
+          "from": "Muvattupuzha (67)",
+          "toId": "433",
+          "to": "Kottarakkara",
+          "departure": "11:00",
+          "arrival": "14:40",
+          "fare": 171
+        },
+        {
+          "fromId": "440",
+          "from": "Muvattupuzha (67)",
+          "toId": "439",
+          "to": "Kottayam (5)",
+          "departure": "11:00",
+          "arrival": "12:20",
+          "fare": 78
+        },
+        {
+          "fromId": "440",
+          "from": "Muvattupuzha (67)",
+          "toId": "437",
+          "to": "Thiruvalla (51)",
+          "departure": "11:00",
+          "arrival": "12:55",
+          "fare": 112
+        },
+        {
+          "fromId": "440",
+          "from": "Muvattupuzha (67)",
+          "toId": "443",
+          "to": "Trivandrum (1)",
+          "departure": "11:00",
+          "arrival": "16:20",
+          "fare": 249
+        },
+        {
+          "fromId": "441",
+          "from": "Perumbavoor (69)",
+          "toId": "434",
+          "to": "Adoor (42)",
+          "departure": "10:35",
+          "arrival": "14:00",
+          "fare": 171
+        },
+        {
+          "fromId": "441",
+          "from": "Perumbavoor (69)",
+          "toId": "1323",
+          "to": "Changanassery (52)",
+          "departure": "10:35",
+          "arrival": "12:40",
+          "fare": 125
+        },
+        {
+          "fromId": "441",
+          "from": "Perumbavoor (69)",
+          "toId": "436",
+          "to": "Chengannur (50)",
+          "departure": "10:35",
+          "arrival": "13:15",
+          "fare": 144
+        },
+        {
+          "fromId": "441",
+          "from": "Perumbavoor (69)",
+          "toId": "433",
+          "to": "Kottarakkara",
+          "departure": "10:35",
+          "arrival": "14:40",
+          "fare": 193
+        },
+        {
+          "fromId": "441",
+          "from": "Perumbavoor (69)",
+          "toId": "439",
+          "to": "Kottayam (5)",
+          "departure": "10:35",
+          "arrival": "12:20",
+          "fare": 100
+        },
+        {
+          "fromId": "441",
+          "from": "Perumbavoor (69)",
+          "toId": "440",
+          "to": "Muvattupuzha (67)",
+          "departure": "10:35",
+          "arrival": "11:00",
+          "fare": 36
+        },
+        {
+          "fromId": "441",
+          "from": "Perumbavoor (69)",
+          "toId": "437",
+          "to": "Thiruvalla (51)",
+          "departure": "10:35",
+          "arrival": "12:55",
+          "fare": 133
+        },
+        {
+          "fromId": "441",
+          "from": "Perumbavoor (69)",
+          "toId": "443",
+          "to": "Trivandrum (1)",
+          "departure": "10:35",
+          "arrival": "16:20",
+          "fare": 271
+        },
+        {
+          "fromId": "437",
+          "from": "Thiruvalla (51)",
+          "toId": "434",
+          "to": "Adoor (42)",
+          "departure": "12:55",
+          "arrival": "14:00",
+          "fare": 52
+        },
+        {
+          "fromId": "437",
+          "from": "Thiruvalla (51)",
+          "toId": "436",
+          "to": "Chengannur (50)",
+          "departure": "12:55",
+          "arrival": "13:15",
+          "fare": 23
+        },
+        {
+          "fromId": "437",
+          "from": "Thiruvalla (51)",
+          "toId": "433",
+          "to": "Kottarakkara",
+          "departure": "12:55",
+          "arrival": "14:40",
+          "fare": 75
+        },
+        {
+          "fromId": "437",
+          "from": "Thiruvalla (51)",
+          "toId": "443",
+          "to": "Trivandrum (1)",
+          "departure": "12:55",
+          "arrival": "16:20",
+          "fare": 160
+        },
+        {
+          "fromId": "506",
+          "from": "Thrissur (8)",
+          "toId": "434",
+          "to": "Adoor (42)",
+          "departure": "09:15",
+          "arrival": "14:00",
+          "fare": 236
+        },
+        {
+          "fromId": "506",
+          "from": "Thrissur (8)",
+          "toId": "466",
+          "to": "Chalakudy (75)",
+          "departure": "09:15",
+          "arrival": "09:55",
+          "fare": 47
+        },
+        {
+          "fromId": "506",
+          "from": "Thrissur (8)",
+          "toId": "1323",
+          "to": "Changanassery (52)",
+          "departure": "09:15",
+          "arrival": "12:40",
+          "fare": 190
+        },
+        {
+          "fromId": "506",
+          "from": "Thrissur (8)",
+          "toId": "436",
+          "to": "Chengannur (50)",
+          "departure": "09:15",
+          "arrival": "13:15",
+          "fare": 209
+        },
+        {
+          "fromId": "506",
+          "from": "Thrissur (8)",
+          "toId": "433",
+          "to": "Kottarakkara",
+          "departure": "09:15",
+          "arrival": "14:40",
+          "fare": 258
+        },
+        {
+          "fromId": "506",
+          "from": "Thrissur (8)",
+          "toId": "439",
+          "to": "Kottayam (5)",
+          "departure": "09:15",
+          "arrival": "12:20",
+          "fare": 171
+        },
+        {
+          "fromId": "506",
+          "from": "Thrissur (8)",
+          "toId": "440",
+          "to": "Muvattupuzha (67)",
+          "departure": "09:15",
+          "arrival": "11:00",
+          "fare": 103
+        },
+        {
+          "fromId": "506",
+          "from": "Thrissur (8)",
+          "toId": "441",
+          "to": "Perumbavoor (69)",
+          "departure": "09:15",
+          "arrival": "10:35",
+          "fare": 81
+        },
+        {
+          "fromId": "506",
+          "from": "Thrissur (8)",
+          "toId": "437",
+          "to": "Thiruvalla (51)",
+          "departure": "09:15",
+          "arrival": "12:55",
+          "fare": 198
+        },
+        {
+          "fromId": "506",
+          "from": "Thrissur (8)",
+          "toId": "443",
+          "to": "Trivandrum (1)",
+          "departure": "09:15",
+          "arrival": "16:20",
+          "fare": 336
         }
       ]
     }
