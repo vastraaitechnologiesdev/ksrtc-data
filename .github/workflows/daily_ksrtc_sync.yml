@@ -1,0 +1,35 @@
+name: Daily KSRTC Timetable & Cancellation Sync
+
+on:
+  schedule:
+    # ദിവസവും രാവിലെ 4:30 AM IST (11:00 PM UTC) ന് തനിയെ റൺ ആകും
+    - cron: '0 23 * * *'
+  workflow_dispatch: # എപ്പോൾ വേണമെങ്കിലും മാനുവലായി Run button അമർത്തി ടെസ്റ്റ് ചെയ്യാം
+
+permissions:
+  contents: write
+
+jobs:
+  update-timetable:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Install Dependencies
+        run: pip install requests
+
+      - name: Run KSRTC Collector & Cancellation Check
+        run: python -u ksrtc_all_kerala.py
+
+      - name: Commit & Push Updated JSON
+        run: |
+          git config --local user.email "vastradevofficial@gmail.com"
+          git config --local user.name "V Astra AI Bot"
+          git add all_kerala_ksrtc.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update KSRTC timetable & cancellations" && git push)
