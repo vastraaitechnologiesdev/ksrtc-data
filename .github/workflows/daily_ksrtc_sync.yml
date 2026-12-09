@@ -2,8 +2,8 @@ name: Daily KSRTC Timetable & Cancellation Sync
 
 on:
   schedule:
-    # ദിവസവും രാവിലെ 4:30 AM IST (11:00 PM UTC) ന് തനിയെ റൺ ആകും
-    - cron: '0 23 * * *'
+    # ദിവസവും രാവിലെ 4:17 AM IST (10:47 PM UTC) ന് തനിയെ റൺ ആകും
+    - cron: '47 22 * * *'
   workflow_dispatch: # എപ്പോൾ വേണമെങ്കിലും മാനുവലായി Run button അമർത്തി ടെസ്റ്റ് ചെയ്യാം
 
 permissions:
